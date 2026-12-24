@@ -179,7 +179,7 @@ export const textos: Record<Lingua, Textos> = {
       "theta": [
         {
           "texto": "Já fiz com a Fê leitura de mapa astral, ThetaHealing e constelação, e é tudo maravilhoso. A constelação e o ThetaHealing foram as últimas coisas que me deram a sensação de ter destravado a minha vida.",
-          "autora": "Joana"
+          "autora": "cliente de ThetaHealing"
         },
         {
           "texto": "Ela captou todas as nuances a serem trabalhadas em pouquíssimo tempo de conversa e trouxe a limpeza necessária para romper com padrões que não me serviam mais.",
@@ -193,7 +193,7 @@ export const textos: Record<Lingua, Textos> = {
       "constelacao": [
         {
           "texto": "Já fiz com a Fê leitura de mapa astral, ThetaHealing e constelação, e é tudo maravilhoso. A constelação e o ThetaHealing foram as últimas coisas que me deram a sensação de ter destravado a minha vida.",
-          "autora": "Joana"
+          "autora": "cliente de constelação"
         },
         {
           "texto": "A constelação abriu caminhos internos e trouxe visibilidade para crenças e padrões que eu carregava há anos sem perceber. Foi como acender uma luz.",
@@ -335,7 +335,7 @@ export const textos: Record<Lingua, Textos> = {
       "theta": [
         {
           "texto": "I have had a birth chart reading, ThetaHealing and a constellation with Fê, and it is all wonderful. The constellation and ThetaHealing were the latest things that made me feel my life had been unlocked.",
-          "autora": "Joana"
+          "autora": "ThetaHealing client"
         },
         {
           "texto": "She picked up everything that needed work after a very short conversation and brought the clearing I needed to break patterns that no longer served me.",
@@ -349,7 +349,7 @@ export const textos: Record<Lingua, Textos> = {
       "constelacao": [
         {
           "texto": "I have had a birth chart reading, ThetaHealing and a constellation with Fê, and it is all wonderful. The constellation and ThetaHealing were the latest things that made me feel my life had been unlocked.",
-          "autora": "Joana"
+          "autora": "constellation client"
         },
         {
           "texto": "The constellation opened inner paths and made visible beliefs and patterns I had carried for years without noticing. It was like switching on a light.",
@@ -491,7 +491,7 @@ export const textos: Record<Lingua, Textos> = {
       "theta": [
         {
           "texto": "Hice con Fê lectura de carta astral, ThetaHealing y constelación, y todo es maravilloso. La constelación y el ThetaHealing fueron lo último que me dio la sensación de haber destrabado mi vida.",
-          "autora": "Joana"
+          "autora": "cliente de ThetaHealing"
         },
         {
           "texto": "Captó todos los matices que había que trabajar en muy poco tiempo de conversación y trajo la limpieza necesaria para romper patrones que ya no me servían.",
@@ -505,7 +505,7 @@ export const textos: Record<Lingua, Textos> = {
       "constelacao": [
         {
           "texto": "Hice con Fê lectura de carta astral, ThetaHealing y constelación, y todo es maravilloso. La constelación y el ThetaHealing fueron lo último que me dio la sensación de haber destrabado mi vida.",
-          "autora": "Joana"
+          "autora": "cliente de constelaciones"
         },
         {
           "texto": "La constelación abrió caminos internos y dio visibilidad a creencias y patrones que cargaba desde hacía años sin darme cuenta. Fue como encender una luz.",
