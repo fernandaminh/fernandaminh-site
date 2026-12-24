@@ -11,6 +11,7 @@ export const agendas = {
   mapa: '',
   transitos: '',
   infantil: '',
+  mensal: '',
   theta: '',
   constelacao: '',
 };
@@ -72,6 +73,7 @@ export const textos: Record<Lingua, Textos> = {
     "comoTitulo": "como funciona",
     "passos": [
       "Você escolhe o atendimento e o horário que cabe na sua rotina.",
+      "Envie o pagamento em até 24 horas depois de marcar. Sem o pagamento nesse prazo, o horário é liberado.",
       "Recebe a confirmação por e-mail, com o que precisa saber.",
       "No dia, a gente se encontra online, por videochamada."
     ],
@@ -96,6 +98,13 @@ export const textos: Record<Lingua, Textos> = {
         "linha": "a criança pelo céu do dia em que nasceu",
         "texto": "Para mães e pais compreenderem a essência, os talentos e as necessidades de cada filho.",
         "preco": "R$ 380"
+      },
+      {
+        "id": "mensal",
+        "nome": "Mini leitura mensal",
+        "linha": "um olhar para o seu mês",
+        "texto": "Uma leitura curta sobre o momento que você está vivendo.",
+        "preco": "R$ 77"
       }
     ],
     "destaque": {
@@ -220,6 +229,7 @@ export const textos: Record<Lingua, Textos> = {
     "comoTitulo": "how it works",
     "passos": [
       "Choose the session and the time that fit your routine.",
+      "Send your payment within 24 hours of booking. Without payment in that time, the slot is released.",
       "You receive a confirmation by e-mail with what you need to know.",
       "On the day, we meet online, by video call."
     ],
@@ -244,6 +254,13 @@ export const textos: Record<Lingua, Textos> = {
         "linha": "your child through the sky of their birth day",
         "texto": "For parents to understand each child’s essence, talents and needs.",
         "preco": "R$ 380"
+      },
+      {
+        "id": "mensal",
+        "nome": "Monthly mini reading",
+        "linha": "a look at your month",
+        "texto": "A short reading about the moment you are living.",
+        "preco": "R$ 77"
       }
     ],
     "destaque": {
@@ -368,6 +385,7 @@ export const textos: Record<Lingua, Textos> = {
     "comoTitulo": "cómo funciona",
     "passos": [
       "Eliges la sesión y el horario que encaje en tu rutina.",
+      "Envía el pago en un plazo de 24 horas después de reservar. Sin el pago en ese plazo, el horario queda libre.",
       "Recibes la confirmación por correo, con lo que necesitas saber.",
       "El día de la sesión nos vemos en línea, por videollamada."
     ],
@@ -392,6 +410,13 @@ export const textos: Record<Lingua, Textos> = {
         "linha": "tu hijo a través del cielo del día en que nació",
         "texto": "Para que madres y padres comprendan la esencia, los talentos y las necesidades de cada hijo.",
         "preco": "R$ 380"
+      },
+      {
+        "id": "mensal",
+        "nome": "Mini lectura mensual",
+        "linha": "una mirada a tu mes",
+        "texto": "Una lectura breve sobre el momento que estás viviendo.",
+        "preco": "R$ 77"
       }
     ],
     "destaque": {
