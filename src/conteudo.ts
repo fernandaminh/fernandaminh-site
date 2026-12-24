@@ -1,7 +1,7 @@
 // Textos do site, nos três idiomas. O que muda com frequência está no começo.
 export const site = {
   // true = mostra o aviso de construção e esconde o site do Google
-  rascunho: true,
+  rascunho: false,
   // só números, com 55 e DDD (linha profissional); vazio esconde o botão
   whatsapp: '',
 };
