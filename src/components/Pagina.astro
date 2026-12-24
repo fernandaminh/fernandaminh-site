@@ -1,0 +1,146 @@
+---
+import '@fontsource/cormorant-garamond/500.css';
+import '@fontsource/cormorant-garamond/500-italic.css';
+import '@fontsource-variable/nunito-sans';
+import '../estilo.css';
+import Bandeira from './Bandeira.astro';
+import { site, agendas, mostrarDestaque, rotas, textos, type Lingua, type Pagina } from '../conteudo';
+
+interface Props { lingua: Lingua; pagina: Pagina; }
+const { lingua, pagina } = Astro.props;
+const t = textos[lingua];
+const r = rotas[lingua];
+const linguas: [Lingua, string][] = [['pt', 'Português'], ['en', 'English'], ['es', 'Español']];
+const caminhos = ['astrologia', 'theta', 'constelacao'] as const;
+const atual = pagina === 'astrologia' || pagina === 'theta' || pagina === 'constelacao' ? pagina : null;
+const itens = pagina === 'astrologia' ? t.astrologia : pagina === 'theta' ? [t.theta.item] : pagina === 'constelacao' ? [t.constelacao.item] : [];
+const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Falcão Minh`;
+---
+
+<!doctype html>
+<html lang={t.html}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1030" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{titulo}</title>
+    <meta name="description" content={t.descricao} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={t.descricao} />
+    <meta property="og:type" content="website" />
+    {site.rascunho && <meta name="robots" content="noindex, nofollow" />}
+  </head>
+  <body>
+    {site.rascunho && <p class="faixa">{t.construcao}</p>}
+    <header class="topo">
+      {pagina !== 'capa' && <a class="marca serif" href={r.capa}>← {t.voltar}</a>}
+      <nav class="idiomas">
+        {linguas.map(([l, nome]) => (
+          <a href={rotas[l][pagina]} title={nome} aria-label={nome} aria-current={l === lingua ? 'page' : undefined}><Bandeira lingua={l} /></a>
+        ))}
+      </nav>
+    </header>
+    <main>
+      {pagina === 'capa' && (
+        <section class="coluna capa">
+          <div class="lua" aria-hidden="true"></div>
+          <p class="rotulo">{t.rotulo}</p>
+          <h1 class="serif">Fernanda <span class="em-dourado">Falcão Minh</span></h1>
+          <p class="subtitulo serif italico">{t.frase}</p>
+          <div class="caminhos">
+            {caminhos.map((c) => (
+              <a class="caminho" href={r[c]}><strong class="serif">{t.nomes[c]}</strong><span>{t.linhas[c]}</span></a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {pagina === 'capa' && (
+        <section class="secao secao-2">
+          <div class="coluna bloco"><h2 class="serif">{t.nomes.sobre}</h2>{t.sobre.map((x) => <p>{x}</p>)}</div>
+        </section>
+      )}
+
+      {pagina !== 'capa' && (
+        <section class="coluna titulo-pagina">
+          <h1 class="serif">{t.nomes[pagina]}</h1>
+          {atual && <p class="subtitulo serif italico">{t.linhas[atual]}</p>}
+        </section>
+      )}
+
+      {pagina === 'theta' && (
+        <div class="coluna">
+          {t.theta.blocos.map((b) => (
+            <div class="bloco"><h2 class="serif">{b.titulo}</h2><p>{b.texto}</p></div>
+          ))}
+          <div class="bloco"><p>{t.theta.outras}</p></div>
+        </div>
+      )}
+      {pagina === 'constelacao' && <div class="coluna bloco"><p>{t.constelacao.texto}</p></div>}
+
+      {itens.length > 0 && (
+        <div class="coluna">
+          {itens.map((a) => (
+            <article class="cartao">
+              <h3 class="serif">{a.nome}</h3>
+              <p class="linha serif italico">{a.linha}</p>
+              <p>{a.texto}</p>
+              {a.preco && <p class="preco serif">{a.preco}</p>}
+              <a class="botao-linha" href={agendas[a.id] || '#como'}>{t.agendar}</a>
+            </article>
+          ))}
+        </div>
+      )}
+
+      {pagina === 'astrologia' && mostrarDestaque && (
+        <section class="coluna secao">
+          <h2 class="serif">{t.destaque.titulo}</h2>
+          <p class="chamada serif italico">{t.destaque.linha}</p>
+          {t.destaque.itens.map((i) => (
+            <article class="cartao"><h3 class="serif">{i.nome}</h3><p class="linha serif italico">{i.linha}</p></article>
+          ))}
+        </section>
+      )}
+
+      {atual && (
+        <>
+          <section class="secao secao-2" id="como">
+            <div class="coluna">
+              <h2 class="serif">{t.comoTitulo}</h2>
+              <ol class="passos">
+                {t.passos.map((p, i) => <li><span class="n serif">{i + 1}</span><span>{p}</span></li>)}
+              </ol>
+            </div>
+          </section>
+          <section class="secao">
+            <div class="coluna">
+              <h2 class="serif">{t.dizem}</h2>
+              {t.depoimentos[atual].map((d) => (
+                <article class="cartao"><p class="serif italico">“{d.texto}”</p><p class="detalhe">{d.autora}</p></article>
+              ))}
+            </div>
+          </section>
+        </>
+      )}
+
+      {pagina !== 'capa' && (
+        <nav class="coluna caminhos" aria-label={t.outros}>
+          {caminhos.filter((c) => c !== pagina).map((c) => (
+            <a class="caminho" href={r[c]} style="text-align:center"><strong class="serif">{t.nomes[c]}</strong></a>
+          ))}
+        </nav>
+      )}
+    </main>
+    <footer class="rodape">
+      <p class="nome serif">Fernanda Falcão Minh</p>
+      <p><a href="https://www.instagram.com/fefalcaominhastrologia/">@fefalcaominhastrologia</a></p>
+      {site.whatsapp && (
+        <>
+          <p>{t.duvidas}</p>
+          <a class="botao-linha" href={`https://wa.me/${site.whatsapp}`}>{t.whats}</a>
+        </>
+      )}
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+---
+// Casca das páginas que só abrem por link (guias) ou pela bio (links).
+import '@fontsource/cormorant-garamond/500.css';
+import '@fontsource/cormorant-garamond/500-italic.css';
+import '@fontsource-variable/nunito-sans';
+import '../estilo.css';
+import Bandeira from './Bandeira.astro';
+import { textos, type Lingua } from '../conteudo';
+
+interface Props { lingua: Lingua; titulo: string; caminhos: Record<Lingua, string>; }
+const { lingua, titulo, caminhos } = Astro.props;
+---
+
+<!doctype html>
+<html lang={textos[lingua].html}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1030" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{titulo} · Fernanda Falcão Minh</title>
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+  <body>
+    <header class="topo">
+      <nav class="idiomas">
+        {(['pt', 'en', 'es'] as const).map((l) => (
+          <a href={caminhos[l]} aria-label={l} aria-current={l === lingua ? 'page' : undefined}><Bandeira lingua={l} /></a>
+        ))}
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer class="rodape">
+      <p class="nome serif">Fernanda Falcão Minh</p>
+      <p><a href="https://www.instagram.com/fefalcaominhastrologia/">@fefalcaominhastrologia</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+---
+import Guia from '../../components/Guia.astro';
+import { guias } from '../../conteudo';
+
+export function getStaticPaths() {
+  return Object.keys(guias.pt.g).map((slug) => ({ params: { slug } }));
+}
+---
+
+<Guia lingua="pt" slug={Astro.params.slug!} />

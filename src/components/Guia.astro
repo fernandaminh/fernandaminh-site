@@ -1,0 +1,21 @@
+---
+import Base from './Base.astro';
+import { guias, prefixoGuia, type Lingua } from '../conteudo';
+const { lingua, slug } = Astro.props as { lingua: Lingua; slug: string };
+const t = guias[lingua];
+const [nome, antes] = t.g[slug];
+const caminhos = { pt: `${prefixoGuia.pt}${slug}/`, en: `${prefixoGuia.en}${slug}/`, es: `${prefixoGuia.es}${slug}/` };
+---
+
+<Base lingua={lingua} titulo={`${nome} · ${t.prep}`} caminhos={caminhos}>
+  <section class="coluna titulo-pagina">
+    <p class="rotulo">{t.prep}</p>
+    <h1 class="serif">{nome}</h1>
+    <p class="subtitulo serif italico">{t.ab}</p>
+  </section>
+  <div class="coluna">
+    <ul class="lista">{antes.map((x) => <li>{x}</li>)}</ul>
+    <h2 class="serif">{t.ambiente}</h2>
+    <ul class="lista">{t.comum.map((x) => <li>{x}</li>)}</ul>
+  </div>
+</Base>

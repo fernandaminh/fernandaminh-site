@@ -1,0 +1,22 @@
+---
+import Base from './Base.astro';
+import { site, textos, guias, rotas, rotaLinks, type Lingua } from '../conteudo';
+const { lingua } = Astro.props as { lingua: Lingua };
+const t = textos[lingua];
+const r = rotas[lingua];
+---
+
+<Base lingua={lingua} titulo={guias[lingua].links} caminhos={rotaLinks}>
+  <section class="coluna capa">
+    <div class="lua" aria-hidden="true"></div>
+    <h1 class="serif">Fernanda <span class="em-dourado">Falcão Minh</span></h1>
+    <p class="subtitulo serif italico">{t.rotulo}</p>
+    <div class="caminhos">
+      {(['astrologia', 'theta', 'constelacao'] as const).map((c) => (
+        <a class="caminho" href={r[c]}><strong class="serif">{t.nomes[c]}</strong></a>
+      ))}
+      <a class="caminho" href={r.capa}><strong class="serif">{guias[lingua].site}</strong></a>
+      {site.whatsapp && <a class="caminho" href={`https://wa.me/${site.whatsapp}`}><strong class="serif">WhatsApp</strong></a>}
+    </div>
+  </section>
+</Base>

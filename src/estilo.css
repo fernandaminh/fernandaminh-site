@@ -1,0 +1,139 @@
+
+      :root {
+        --noite: #0d1036;
+        --noite-2: #161a52;
+        --dourado: #e8bb5e;
+        --lilas: #eeb0cf;
+        --lua: #ffffff;
+        --texto: #d9dbf0;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--noite);
+        color: var(--texto);
+        font-family: 'Nunito Sans Variable', system-ui, sans-serif;
+        font-size: 1.05rem;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; }
+      .italico { font-style: italic; }
+      a { color: inherit; }
+      .faixa {
+        background: #1d2560;
+        color: var(--lua);
+        font-size: 0.8rem;
+        text-align: center;
+        padding: 0.55rem 1rem;
+        margin: 0;
+        letter-spacing: 0.02em;
+      }
+      .ceu {
+        position: relative;
+        overflow: hidden;
+        background:
+          radial-gradient(1200px 600px at 50% -10%, #23307a 0%, transparent 60%),
+          radial-gradient(800px 500px at 90% 110%, #2a1d5c 0%, transparent 60%),
+          var(--noite);
+      }
+      .estrelas {
+        position: absolute; inset: 0; pointer-events: none;
+        background-image:
+          radial-gradient(1.2px 1.2px at 12% 18%, #fff 50%, transparent 51%),
+          radial-gradient(1px 1px at 28% 72%, #fff 50%, transparent 51%),
+          radial-gradient(1.5px 1.5px at 45% 30%, #fff8 50%, transparent 51%),
+          radial-gradient(1px 1px at 63% 12%, #fff 50%, transparent 51%),
+          radial-gradient(1.3px 1.3px at 78% 58%, #fff9 50%, transparent 51%),
+          radial-gradient(1px 1px at 88% 24%, #fff 50%, transparent 51%),
+          radial-gradient(1.2px 1.2px at 8% 84%, #fff8 50%, transparent 51%),
+          radial-gradient(1px 1px at 55% 88%, #fff 50%, transparent 51%),
+          radial-gradient(1.4px 1.4px at 35% 50%, #fff7 50%, transparent 51%),
+          radial-gradient(1px 1px at 20% 40%, #fff 50%, transparent 51%),
+          radial-gradient(1.6px 1.6px at 70% 35%, #fff 50%, transparent 51%),
+          radial-gradient(1px 1px at 40% 8%, #fff9 50%, transparent 51%),
+          radial-gradient(1.2px 1.2px at 82% 92%, #fff 50%, transparent 51%),
+          radial-gradient(1px 1px at 4% 55%, #fff 50%, transparent 51%),
+          radial-gradient(1.3px 1.3px at 50% 62%, #fff8 50%, transparent 51%),
+          radial-gradient(1px 1px at 92% 46%, #fff 50%, transparent 51%),
+          radial-gradient(1.1px 1.1px at 16% 96%, #fff 50%, transparent 51%),
+          radial-gradient(1px 1px at 66% 78%, #fff9 50%, transparent 51%),
+          radial-gradient(1.4px 1.4px at 30% 22%, #fff 50%, transparent 51%),
+          radial-gradient(1px 1px at 95% 80%, #fff 50%, transparent 51%);
+        opacity: 0.8;
+        animation: brilho 6s ease-in-out infinite alternate;
+      }
+      @keyframes brilho { from { opacity: 0.55; } to { opacity: 0.95; } }
+      @media (prefers-reduced-motion: reduce) { .estrelas { animation: none; } }
+      .coluna { max-width: 40rem; margin: 0 auto; padding: 0 1.5rem; position: relative; }
+      .abertura { min-height: 92svh; display: flex; flex-direction: column; justify-content: center; text-align: center; padding-top: 4rem; padding-bottom: 4rem; }
+      .lua {
+        position: relative; width: 116px; height: 116px; margin: 0 auto 2.2rem; border-radius: 50%;
+        border: 1.5px solid rgb(232 187 94 / 0.75);
+        box-shadow: 0 0 50px 6px rgb(232 187 94 / 0.12);
+      }
+      .lua::after {
+        content: ''; position: absolute; inset: 0; margin: auto; width: 34px; height: 34px; border-radius: 50%;
+        background: radial-gradient(circle at 40% 40%, #ffe3a3 0%, #f4b544 55%, #e08a1e 100%);
+        box-shadow: 0 0 40px 12px rgb(244 181 68 / 0.45);
+      }
+      .rotulo { margin: 0 0 0.8rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--lilas); }
+      .em-dourado { color: var(--dourado); font-style: italic; }
+      h1 { margin: 0; color: var(--lua); font-size: clamp(2.9rem, 12.5vw, 5.2rem); line-height: 1.02; letter-spacing: 0.01em; }
+      .subtitulo { margin: 1rem 0 0; color: var(--lilas); font-size: clamp(1.35rem, 5.5vw, 1.8rem); }
+      .frase { margin: 1.8rem auto 0; max-width: 28rem; }
+      .botao {
+        display: inline-block; margin-top: 2.4rem; padding: 0.95rem 2.1rem;
+        border-radius: 999px; background: var(--dourado); color: var(--noite);
+        font-weight: 700; text-decoration: none; letter-spacing: 0.02em;
+        box-shadow: 0 8px 30px rgb(216 178 106 / 0.25);
+      }
+      .botao-linha {
+        display: inline-block; margin-top: 1.2rem; padding: 0.7rem 1.5rem; border-radius: 999px;
+        border: 1px solid rgb(216 178 106 / 0.6); color: var(--dourado); text-decoration: none; font-weight: 600;
+      }
+      .secao { padding: 5rem 0; }
+      .secao-2 { background: var(--noite-2); }
+      h2 { margin: 0 0 0.4rem; color: var(--lua); font-size: clamp(2.3rem, 9vw, 3.2rem); line-height: 1.1; text-align: center; }
+      .chamada { text-align: center; color: var(--lilas); font-size: 1.3rem; margin: 0 0 3rem; }
+      .cartao {
+        border: 1px solid rgb(232 185 230 / 0.25); border-radius: 1.25rem;
+        padding: 2rem 1.6rem; margin-bottom: 1.4rem; text-align: center;
+        background: rgb(255 255 255 / 0.025);
+      }
+      .grupo { text-align: center; color: var(--dourado); font-size: 2.1rem; margin: 2.5rem 0 1rem; }
+      .cartao h3 { margin: 0; color: var(--lua); font-size: 2rem; }
+      .cartao .linha { margin: 0.2rem 0 1rem; color: var(--lilas); font-size: 1.2rem; }
+      .cartao .detalhe { font-size: 0.85rem; color: #a9acd0; margin-top: 1rem; }
+      .divisor { width: 3.5rem; height: 1px; background: rgb(216 178 106 / 0.7); margin: 0 auto 2rem; border: 0; }
+      .destaque { display: grid; gap: 1rem; grid-template-columns: 1fr; margin-top: 1rem; }
+      @media (min-width: 560px) { .destaque { grid-template-columns: 1fr 1fr; } }
+      .passos { list-style: none; padding: 0; margin: 0; }
+      .passos li { display: flex; gap: 1.2rem; margin-bottom: 1.6rem; }
+      .passos .n { color: var(--dourado); font-size: 2.2rem; line-height: 1; width: 1.6rem; flex-shrink: 0; }
+      .rodape { text-align: center; padding: 4rem 0 3rem; font-size: 0.9rem; }
+      .rodape .nome { color: var(--lua); font-size: 1.8rem; }
+      .exemplo { display: inline-block; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--noite); background: var(--lilas); border-radius: 999px; padding: 0.1rem 0.6rem; margin-bottom: 0.8rem; }
+    
+      .topo { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.5rem 0; max-width: 40rem; margin: 0 auto; position: relative; z-index: 1; }
+      .topo a { text-decoration: none; }
+      .topo .marca { color: var(--lua); font-size: 1.25rem; }
+      .idiomas { display: flex; gap: 0.6rem; margin-left: auto; }
+      .idiomas a { display: block; width: 28px; height: 20px; border-radius: 4px; overflow: hidden; opacity: 0.55; }
+      .idiomas a[aria-current] { opacity: 1; outline: 1.5px solid var(--dourado); outline-offset: 2px; }
+      .idiomas svg { display: block; width: 100%; height: 100%; }
+      .capa { min-height: 82svh; display: flex; flex-direction: column; justify-content: center; text-align: center; padding-top: 2rem; padding-bottom: 3rem; }
+      .capa .lua { width: 84px; height: 84px; margin-bottom: 1.4rem; }
+      .caminhos { display: grid; gap: 0.9rem; margin-top: 2.2rem; }
+      .caminho { display: block; text-decoration: none; border: 1px solid rgb(232 187 94 / 0.6); border-radius: 1.25rem; padding: 1.25rem 1rem; background: rgb(255 255 255 / 0.04); }
+      .caminho strong { display: block; color: var(--dourado); font-size: 1.9rem; font-weight: 500; line-height: 1.2; }
+      .caminho span { display: block; font-size: 0.95rem; }
+      .discreto { margin-top: 1.6rem; color: var(--lilas); }
+      .titulo-pagina { text-align: center; padding-top: 3.5rem; padding-bottom: 2.5rem; }
+      .bloco p { margin: 0 0 1rem; }
+      .bloco { text-align: center; margin-bottom: 2.5rem; }
+      .bloco h2 { font-size: 2rem; }
+      .coluna.secao { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .lista { padding-left: 1.2rem; margin: 0 0 2.5rem; } .lista li { margin-bottom: 0.9rem; }
+      .preco { font-size: 1.7rem; color: var(--dourado); margin: 0 0 0.4rem; }
