@@ -8,12 +8,12 @@ export const site = {
 
 // Links das páginas de agendamento no Google; vazio leva ao "como funciona"
 export const agendas = {
-  mapa: '',
-  transitos: '',
-  infantil: '',
+  mapa: 'https://cal.com/fernandaminh/mapa-astral',
+  transitos: 'https://cal.com/fernandaminh/transitos',
+  infantil: 'https://cal.com/fernandaminh/mapa-infantil',
   mensal: '',
-  theta: '',
-  constelacao: '',
+  theta: 'https://cal.com/fernandaminh/thetahealing',
+  constelacao: 'https://cal.com/fernandaminh/constelacao',
 };
 
 // Destaque da época (hoje: janeiro e fevereiro). false esconde.
