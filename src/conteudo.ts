@@ -8,6 +8,7 @@ export const site = {
 
 // Links das páginas de agendamento no Google; vazio leva ao "como funciona"
 export const agendas = {
+  intencoes: 'https://cal.com/fernandaminh/mapa-das-intencoes',
   mapa: 'https://cal.com/fernandaminh/mapa-astral',
   transitos: 'https://cal.com/fernandaminh/transitos',
   infantil: 'https://cal.com/fernandaminh/mapa-infantil',
@@ -37,7 +38,7 @@ interface Textos {
   agendar: string; voltar: string; outros: string; dizem: string; duvidas: string; whats: string;
   comoTitulo: string; passos: string[];
   astrologia: Atendimento[];
-  destaque: { titulo: string; linha: string; itens: { nome: string; linha: string }[] };
+  destaque: { titulo: string; linha: string; itens: { nome: string; linha: string; id?: keyof typeof agendas }[] };
   theta: { blocos: { titulo: string; texto: string }[]; outras: string; item: Atendimento };
   constelacao: { texto: string; item: Atendimento };
   sobre: string[];
@@ -75,7 +76,7 @@ export const textos: Record<Lingua, Textos> = {
       "Você escolhe o atendimento e o horário que cabe na sua rotina.",
       "Envie o pagamento em até 24 horas depois de marcar. Sem o pagamento nesse prazo, o horário é liberado.",
       "Recebe a confirmação por e-mail, com o que precisa saber.",
-      "No dia, a gente se encontra online, por videochamada."
+      "No dia, a gente se encontra online: Zoom, Google Meet ou WhatsApp, como você preferir."
     ],
     "astrologia": [
       {
@@ -112,6 +113,7 @@ export const textos: Record<Lingua, Textos> = {
       "linha": "até o final de fevereiro",
       "itens": [
         {
+          "id": "intencoes",
           "nome": "Mapa das Intenções · R$ 147",
           "linha": "um mapa com as suas metas para o ano, a partir de uma técnica de energia, e uma sessão de ThetaHealing para liberar os bloqueios"
         },
@@ -122,6 +124,10 @@ export const textos: Record<Lingua, Textos> = {
         {
           "nome": "Combo com os dois · R$ 247",
           "linha": "de R$ 294"
+        },
+        {
+          "nome": "Marte retrógrado · R$ 47",
+          "linha": "de 10 de janeiro a 1º de abril: um áudio só seu, de 7 a 10 minutos, a partir do seu mapa, sobre a área da sua vida que Marte vai movimentar e como usar melhor essa força. R$ 47 até 31/01, depois R$ 67 até 28/02"
         }
       ]
     },
@@ -231,7 +237,7 @@ export const textos: Record<Lingua, Textos> = {
       "Choose the session and the time that fit your routine.",
       "Send your payment within 24 hours of booking. Without payment in that time, the slot is released.",
       "You receive a confirmation by e-mail with what you need to know.",
-      "On the day, we meet online, by video call."
+      "On the day, we meet online: Zoom, Google Meet or WhatsApp, whichever you prefer."
     ],
     "astrologia": [
       {
@@ -268,6 +274,7 @@ export const textos: Record<Lingua, Textos> = {
       "linha": "until the end of February",
       "itens": [
         {
+          "id": "intencoes",
           "nome": "Map of Intentions · R$ 147",
           "linha": "a map of your goals for the year, based on an energy technique, and a ThetaHealing session to release blocks"
         },
@@ -278,6 +285,10 @@ export const textos: Record<Lingua, Textos> = {
         {
           "nome": "Both together · R$ 247",
           "linha": "instead of R$ 294"
+        },
+        {
+          "nome": "Mars retrograde · R$ 47",
+          "linha": "January 10 to April 1: an audio just for you, 7 to 10 minutes, based on your chart, on the area of your life Mars will stir and how to use that force well. R$ 47 until January 31, then R$ 67 until February 28"
         }
       ]
     },
@@ -387,7 +398,7 @@ export const textos: Record<Lingua, Textos> = {
       "Eliges la sesión y el horario que encaje en tu rutina.",
       "Envía el pago en un plazo de 24 horas después de reservar. Sin el pago en ese plazo, el horario queda libre.",
       "Recibes la confirmación por correo, con lo que necesitas saber.",
-      "El día de la sesión nos vemos en línea, por videollamada."
+      "El día de la sesión nos vemos en línea: Zoom, Google Meet o WhatsApp, como prefieras."
     ],
     "astrologia": [
       {
@@ -424,6 +435,7 @@ export const textos: Record<Lingua, Textos> = {
       "linha": "hasta finales de febrero",
       "itens": [
         {
+          "id": "intencoes",
           "nome": "Mapa de las Intenciones · R$ 147",
           "linha": "un mapa con tus metas para el año, a partir de una técnica de energía, y una sesión de ThetaHealing para liberar los bloqueos"
         },
@@ -434,6 +446,10 @@ export const textos: Record<Lingua, Textos> = {
         {
           "nome": "Los dos juntos · R$ 247",
           "linha": "antes R$ 294"
+        },
+        {
+          "nome": "Marte retrógrado · R$ 47",
+          "linha": "del 10 de enero al 1 de abril: un audio solo para ti, de 7 a 10 minutos, a partir de tu carta, sobre el área de tu vida que Marte va a mover y cómo usar mejor esa fuerza. R$ 47 hasta el 31/01, después R$ 67 hasta el 28/02"
         }
       ]
     },

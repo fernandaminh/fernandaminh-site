@@ -99,7 +99,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
           <h2 class="serif">{t.destaque.titulo}</h2>
           <p class="chamada serif italico">{t.destaque.linha}</p>
           {t.destaque.itens.map((i) => (
-            <article class="cartao"><h3 class="serif">{i.nome}</h3><p class="linha serif italico">{i.linha}</p></article>
+            <article class="cartao"><h3 class="serif">{i.nome}</h3><p class="linha serif italico">{i.linha}</p>{i.id && <a class="botao-linha" href={agendas[i.id]}>{t.agendar}</a>}</article>
           ))}
         </section>
       )}
