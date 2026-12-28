@@ -13,6 +13,7 @@ const t = textos[lingua];
 const r = rotas[lingua];
 const linguas: [Lingua, string][] = [['pt', 'Português'], ['en', 'English'], ['es', 'Español']];
 const caminhos = ['astrologia', 'theta', 'constelacao'] as const;
+const zap = (msg: string) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}`;
 const atual = pagina === 'astrologia' || pagina === 'theta' || pagina === 'constelacao' ? pagina : null;
 const itens = pagina === 'astrologia' ? t.astrologia : pagina === 'theta' ? [t.theta.item] : pagina === 'constelacao' ? [t.constelacao.item] : [];
 const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Falcão Minh`;
@@ -88,7 +89,9 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
               <p class="linha serif italico">{a.linha}</p>
               <p>{a.texto}</p>
               {a.preco && <p class="preco serif">{a.preco}</p>}
-              <a class="botao-linha" href={agendas[a.id] || '#como'}>{t.agendar}</a>
+              {a.pedido && site.whatsapp
+                ? <a class="botao-linha" href={zap(a.pedido)}>{t.pedir}</a>
+                : <a class="botao-linha" href={agendas[a.id] || '#como'}>{t.agendar}</a>}
             </article>
           ))}
         </div>
@@ -99,7 +102,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
           <h2 class="serif">{t.destaque.titulo}</h2>
           <p class="chamada serif italico">{t.destaque.linha}</p>
           {t.destaque.itens.map((i) => (
-            <article class="cartao"><h3 class="serif">{i.nome}</h3><p class="linha serif italico">{i.linha}</p>{i.id && <a class="botao-linha" href={agendas[i.id]}>{t.agendar}</a>}</article>
+            <article class="cartao"><h3 class="serif">{i.nome}</h3><p class="linha serif italico">{i.linha}</p>{i.id && <a class="botao-linha" href={agendas[i.id]}>{t.agendar}</a>}{i.pedido && site.whatsapp && <a class="botao-linha" href={zap(i.pedido)}>{t.pedir}</a>}</article>
           ))}
         </section>
       )}
@@ -139,7 +142,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
       {site.whatsapp && (
         <>
           <p>{t.duvidas}</p>
-          <a class="botao-linha" href={`https://wa.me/${site.whatsapp}`}>{t.whats}</a>
+          <a class="botao-linha" href={zap(t.ola)}>{t.whats}</a>
         </>
       )}
     </footer>

@@ -3,7 +3,7 @@ export const site = {
   // true = mostra o aviso de construção e esconde o site do Google
   rascunho: false,
   // só números, com 55 e DDD (linha profissional); vazio esconde o botão
-  whatsapp: '',
+  whatsapp: '5521997505808',
 };
 
 // Links das páginas de agendamento no Google; vazio leva ao "como funciona"
@@ -29,16 +29,16 @@ export const rotas: Record<Lingua, Record<Pagina, string>> = {
   es: { capa: '/es/', astrologia: '/es/astrologia/', theta: '/es/thetahealing/', constelacao: '/es/constelaciones/' },
 };
 
-interface Atendimento { id: keyof typeof agendas; nome: string; linha: string; texto: string; preco?: string; }
+interface Atendimento { id: keyof typeof agendas; nome: string; linha: string; texto: string; preco?: string; pedido?: string; }
 interface Depoimento { texto: string; autora: string; }
 interface Textos {
   html: string; titulo: string; descricao: string; construcao: string; rotulo: string; frase: string;
   nomes: Record<'astrologia' | 'theta' | 'constelacao' | 'sobre', string>;
   linhas: Record<'astrologia' | 'theta' | 'constelacao', string>;
-  agendar: string; voltar: string; outros: string; dizem: string; duvidas: string; whats: string;
+  agendar: string; voltar: string; outros: string; dizem: string; duvidas: string; whats: string; pedir: string; ola: string;
   comoTitulo: string; passos: string[];
   astrologia: Atendimento[];
-  destaque: { titulo: string; linha: string; itens: { nome: string; linha: string; id?: keyof typeof agendas }[] };
+  destaque: { titulo: string; linha: string; itens: { nome: string; linha: string; id?: keyof typeof agendas; pedido?: string }[] };
   theta: { blocos: { titulo: string; texto: string }[]; outras: string; item: Atendimento };
   constelacao: { texto: string; item: Atendimento };
   sobre: string[];
@@ -71,6 +71,8 @@ export const textos: Record<Lingua, Textos> = {
     "dizem": "o que dizem",
     "duvidas": "dúvidas? me chama no WhatsApp",
     "whats": "falar no WhatsApp",
+    "pedir": "pedir pelo WhatsApp",
+    "ola": "Olá, Fê! Vim pelo seu site.",
     "comoTitulo": "como funciona",
     "passos": [
       "Você escolhe o atendimento e o horário que cabe na sua rotina.",
@@ -105,7 +107,8 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Mini leitura mensal",
         "linha": "um olhar para o seu mês",
         "texto": "Uma leitura curta sobre o momento que você está vivendo.",
-        "preco": "R$ 77"
+        "preco": "R$ 77",
+        "pedido": "Olá, Fê! Vim pelo seu site e quero a Mini Leitura Mensal. Minha data, hora e cidade de nascimento:"
       }
     ],
     "destaque": {
@@ -119,15 +122,18 @@ export const textos: Record<Lingua, Textos> = {
         },
         {
           "nome": "Mini Leitura Anual · R$ 147",
-          "linha": "um áudio sobre o novo ciclo e um áudio de 8 a 12 minutos sobre o seu mapa"
+          "linha": "um áudio sobre o novo ciclo e um áudio de 8 a 12 minutos sobre o seu mapa",
+          "pedido": "Olá, Fê! Vim pelo seu site e quero a Mini Leitura Anual. Minha data, hora e cidade de nascimento:"
         },
         {
           "nome": "Combo com os dois · R$ 247",
-          "linha": "de R$ 294"
+          "linha": "de R$ 294",
+          "pedido": "Olá, Fê! Vim pelo seu site e quero o combo Mini Leitura Anual + Mapa das Intenções. Minha data, hora e cidade de nascimento:"
         },
         {
           "nome": "Marte retrógrado · R$ 47",
-          "linha": "de 10 de janeiro a 1º de abril: um áudio só seu, de 7 a 10 minutos, a partir do seu mapa, sobre a área da sua vida que Marte vai movimentar e como usar melhor essa força. R$ 47 até 31/01, depois R$ 67 até 28/02"
+          "linha": "de 10 de janeiro a 1º de abril: um áudio só seu, de 7 a 10 minutos, a partir do seu mapa, sobre a área da sua vida que Marte vai movimentar e como usar melhor essa força. R$ 47 até 31/01, depois R$ 67 até 28/02",
+          "pedido": "Olá, Fê! Vim pelo seu site e quero o áudio de Marte retrógrado. Minha data, hora e cidade de nascimento:"
         }
       ]
     },
@@ -232,6 +238,8 @@ export const textos: Record<Lingua, Textos> = {
     "dizem": "kind words",
     "duvidas": "questions? message me on WhatsApp",
     "whats": "chat on WhatsApp",
+    "pedir": "order on WhatsApp",
+    "ola": "Hi Fê! I found you through your website.",
     "comoTitulo": "how it works",
     "passos": [
       "Choose the session and the time that fit your routine.",
@@ -266,7 +274,8 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Monthly mini reading",
         "linha": "a look at your month",
         "texto": "A short reading about the moment you are living.",
-        "preco": "R$ 77"
+        "preco": "R$ 77",
+        "pedido": "Hi Fê! I found you through your website and I would like the Monthly Mini Reading. My date, time and city of birth:"
       }
     ],
     "destaque": {
@@ -280,15 +289,18 @@ export const textos: Record<Lingua, Textos> = {
         },
         {
           "nome": "Annual Mini Reading · R$ 147",
-          "linha": "an audio about the new cycle and an 8 to 12 minute audio about your chart"
+          "linha": "an audio about the new cycle and an 8 to 12 minute audio about your chart",
+          "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading. My date, time and city of birth:"
         },
         {
           "nome": "Both together · R$ 247",
-          "linha": "instead of R$ 294"
+          "linha": "instead of R$ 294",
+          "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading + Map of Intentions combo. My date, time and city of birth:"
         },
         {
           "nome": "Mars retrograde · R$ 47",
-          "linha": "January 10 to April 1: an audio just for you, 7 to 10 minutes, based on your chart, on the area of your life Mars will stir and how to use that force well. R$ 47 until January 31, then R$ 67 until February 28"
+          "linha": "January 10 to April 1: an audio just for you, 7 to 10 minutes, based on your chart, on the area of your life Mars will stir and how to use that force well. R$ 47 until January 31, then R$ 67 until February 28",
+          "pedido": "Hi Fê! I found you through your website and I would like the Mars retrograde audio. My date, time and city of birth:"
         }
       ]
     },
@@ -393,6 +405,8 @@ export const textos: Record<Lingua, Textos> = {
     "dizem": "lo que dicen",
     "duvidas": "¿dudas? escríbeme por WhatsApp",
     "whats": "hablar por WhatsApp",
+    "pedir": "pedir por WhatsApp",
+    "ola": "¡Hola, Fê! Vengo de tu sitio.",
     "comoTitulo": "cómo funciona",
     "passos": [
       "Eliges la sesión y el horario que encaje en tu rutina.",
@@ -427,7 +441,8 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Mini lectura mensual",
         "linha": "una mirada a tu mes",
         "texto": "Una lectura breve sobre el momento que estás viviendo.",
-        "preco": "R$ 77"
+        "preco": "R$ 77",
+        "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Mensual. Mi fecha, hora y ciudad de nacimiento:"
       }
     ],
     "destaque": {
@@ -441,15 +456,18 @@ export const textos: Record<Lingua, Textos> = {
         },
         {
           "nome": "Mini Lectura Anual · R$ 147",
-          "linha": "un audio sobre el nuevo ciclo y un audio de 8 a 12 minutos sobre tu carta"
+          "linha": "un audio sobre el nuevo ciclo y un audio de 8 a 12 minutos sobre tu carta",
+          "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Anual. Mi fecha, hora y ciudad de nacimiento:"
         },
         {
           "nome": "Los dos juntos · R$ 247",
-          "linha": "antes R$ 294"
+          "linha": "antes R$ 294",
+          "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el combo Mini Lectura Anual + Mapa de las Intenciones. Mi fecha, hora y ciudad de nacimiento:"
         },
         {
           "nome": "Marte retrógrado · R$ 47",
-          "linha": "del 10 de enero al 1 de abril: un audio solo para ti, de 7 a 10 minutos, a partir de tu carta, sobre el área de tu vida que Marte va a mover y cómo usar mejor esa fuerza. R$ 47 hasta el 31/01, después R$ 67 hasta el 28/02"
+          "linha": "del 10 de enero al 1 de abril: un audio solo para ti, de 7 a 10 minutos, a partir de tu carta, sobre el área de tu vida que Marte va a mover y cómo usar mejor esa fuerza. R$ 47 hasta el 31/01, después R$ 67 hasta el 28/02",
+          "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el audio de Marte retrógrado. Mi fecha, hora y ciudad de nacimiento:"
         }
       ]
     },
