@@ -71,7 +71,7 @@ export const textos: Record<Lingua, Textos> = {
     "dizem": "o que dizem",
     "duvidas": "dúvidas? me chama no WhatsApp",
     "whats": "falar no WhatsApp",
-    "pedir": "pedir pelo WhatsApp",
+    "pedir": "eu quero",
     "ola": "Olá, Fê! Vim pelo seu site.",
     "comoTitulo": "como funciona",
     "passos": [
@@ -238,7 +238,7 @@ export const textos: Record<Lingua, Textos> = {
     "dizem": "kind words",
     "duvidas": "questions? message me on WhatsApp",
     "whats": "chat on WhatsApp",
-    "pedir": "order on WhatsApp",
+    "pedir": "I want it",
     "ola": "Hi Fê! I found you through your website.",
     "comoTitulo": "how it works",
     "passos": [
@@ -405,7 +405,7 @@ export const textos: Record<Lingua, Textos> = {
     "dizem": "lo que dicen",
     "duvidas": "¿dudas? escríbeme por WhatsApp",
     "whats": "hablar por WhatsApp",
-    "pedir": "pedir por WhatsApp",
+    "pedir": "lo quiero",
     "ola": "¡Hola, Fê! Vengo de tu sitio.",
     "comoTitulo": "cómo funciona",
     "passos": [
