@@ -35,6 +35,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
   </head>
   <body>
     {site.rascunho && <p class="faixa">{t.construcao}</p>}
+    {pagina === 'capa' && mostrarDestaque && <a class="promo" href={`${r.astrologia}#promocoes`}>{t.faixa} →</a>}
     <header class="topo">
       {pagina !== 'capa' && <a class="marca serif" href={r.capa}>← {t.voltar}</a>}
       <nav class="idiomas">
@@ -98,7 +99,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
       )}
 
       {pagina === 'astrologia' && mostrarDestaque && (
-        <section class="coluna secao">
+        <section class="coluna secao" id="promocoes">
           <h2 class="serif">{t.destaque.titulo}</h2>
           <p class="chamada serif italico">{t.destaque.linha}</p>
           {t.destaque.itens.map((i) => (

@@ -30,6 +30,7 @@
         margin: 0;
         letter-spacing: 0.02em;
       }
+      .promo { display: block; background: var(--dourado); color: var(--noite); font-size: 0.82rem; font-weight: 700; line-height: 1.4; text-align: center; padding: 0.5rem 1rem; text-decoration: none; }
       .ceu {
         position: relative;
         overflow: hidden;

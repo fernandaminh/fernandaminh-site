@@ -35,7 +35,7 @@ interface Textos {
   html: string; titulo: string; descricao: string; construcao: string; rotulo: string; frase: string;
   nomes: Record<'astrologia' | 'theta' | 'constelacao' | 'sobre', string>;
   linhas: Record<'astrologia' | 'theta' | 'constelacao', string>;
-  agendar: string; voltar: string; outros: string; dizem: string; duvidas: string; whats: string; pedir: string; ola: string;
+  agendar: string; voltar: string; outros: string; dizem: string; duvidas: string; whats: string; pedir: string; ola: string; faixa: string;
   comoTitulo: string; passos: string[];
   astrologia: Atendimento[];
   destaque: { titulo: string; linha: string; itens: { nome: string; linha: string; id?: keyof typeof agendas; pedido?: string }[] };
@@ -72,6 +72,7 @@ export const textos: Record<Lingua, Textos> = {
     "duvidas": "dúvidas? me chama no WhatsApp",
     "whats": "falar no WhatsApp",
     "pedir": "eu quero",
+    "faixa": "Em promoção até o fim de fevereiro: Marte retrógrado, Mapa das Intenções e Mini Leitura Anual",
     "ola": "Olá, Fê! Vim pelo seu site.",
     "comoTitulo": "como funciona",
     "passos": [
@@ -105,8 +106,8 @@ export const textos: Record<Lingua, Textos> = {
       {
         "id": "mensal",
         "nome": "Mini leitura mensal",
-        "linha": "um olhar para o seu mês",
-        "texto": "Uma leitura curta sobre o momento que você está vivendo.",
+        "linha": "a Lua no seu mapa, a cada mês",
+        "texto": "Um áudio personalizado, de 10 a 12 minutos, com a influência da Lua no seu mapa astral, mostrando os temas que estarão em destaque no mês. O valor é do ciclo completo, as duas Luas. Os áudios são enviados por WhatsApp ou e-mail, e você pode reservar a sua leitura a cada início de mês.",
         "preco": "R$ 77",
         "pedido": "Olá, Fê! Vim pelo seu site e quero a Mini Leitura Mensal. Minha data, hora e cidade de nascimento:"
       }
@@ -239,6 +240,7 @@ export const textos: Record<Lingua, Textos> = {
     "duvidas": "questions? message me on WhatsApp",
     "whats": "chat on WhatsApp",
     "pedir": "I want it",
+    "faixa": "On offer until the end of February: Mars retrograde, Map of Intentions and Annual Mini Reading",
     "ola": "Hi Fê! I found you through your website.",
     "comoTitulo": "how it works",
     "passos": [
@@ -272,8 +274,8 @@ export const textos: Record<Lingua, Textos> = {
       {
         "id": "mensal",
         "nome": "Monthly mini reading",
-        "linha": "a look at your month",
-        "texto": "A short reading about the moment you are living.",
+        "linha": "the Moon in your chart, every month",
+        "texto": "A personal audio, 10 to 12 minutes, on how the Moon touches your birth chart, showing the themes that will stand out in the month. The price covers the full cycle, both Moons. Audios are sent by WhatsApp or e-mail, and you can book your reading at the start of each month.",
         "preco": "R$ 77",
         "pedido": "Hi Fê! I found you through your website and I would like the Monthly Mini Reading. My date, time and city of birth:"
       }
@@ -406,6 +408,7 @@ export const textos: Record<Lingua, Textos> = {
     "duvidas": "¿dudas? escríbeme por WhatsApp",
     "whats": "hablar por WhatsApp",
     "pedir": "lo quiero",
+    "faixa": "En promoción hasta fines de febrero: Marte retrógrado, Mapa de las Intenciones y Mini Lectura Anual",
     "ola": "¡Hola, Fê! Vengo de tu sitio.",
     "comoTitulo": "cómo funciona",
     "passos": [
@@ -439,8 +442,8 @@ export const textos: Record<Lingua, Textos> = {
       {
         "id": "mensal",
         "nome": "Mini lectura mensual",
-        "linha": "una mirada a tu mes",
-        "texto": "Una lectura breve sobre el momento que estás viviendo.",
+        "linha": "la Luna en tu carta, cada mes",
+        "texto": "Un audio personalizado, de 10 a 12 minutos, con la influencia de la Luna en tu carta astral, que muestra los temas que se destacarán en el mes. El valor es del ciclo completo, las dos Lunas. Los audios se envían por WhatsApp o correo, y puedes reservar tu lectura a comienzos de cada mes.",
         "preco": "R$ 77",
         "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Mensual. Mi fecha, hora y ciudad de nacimiento:"
       }
