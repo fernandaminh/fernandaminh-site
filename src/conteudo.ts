@@ -29,7 +29,7 @@ export const rotas: Record<Lingua, Record<Pagina, string>> = {
   es: { capa: '/es/', astrologia: '/es/astrologia/', theta: '/es/thetahealing/', constelacao: '/es/constelaciones/' },
 };
 
-interface Atendimento { id: keyof typeof agendas; nome: string; linha: string; texto: string; preco?: string; pedido?: string; }
+interface Atendimento { id: keyof typeof agendas; nome: string; linha: string; texto: string; preco?: string; pedido?: string; itens?: string[]; }
 interface Depoimento { texto: string; autora: string; }
 interface Textos {
   html: string; titulo: string; descricao: string; construcao: string; rotulo: string; frase: string;
@@ -77,7 +77,7 @@ export const textos: Record<Lingua, Textos> = {
     "comoTitulo": "como funciona",
     "passos": [
       "Você escolhe o atendimento e o horário que cabe na sua rotina.",
-      "Envie o pagamento em até 24 horas depois de marcar. Sem o pagamento nesse prazo, o horário é liberado.",
+      "Depois de marcar, você recebe pelo WhatsApp a chave Pix e as orientações. O pagamento precisa ser enviado em até 24 horas; sem ele, o horário é liberado.",
       "Recebe a confirmação por e-mail, com o que precisa saber.",
       "No dia, a gente se encontra online: Zoom, Google Meet ou WhatsApp, como você preferir."
     ],
@@ -86,7 +86,8 @@ export const textos: Record<Lingua, Textos> = {
         "id": "mapa",
         "nome": "Mapa astral",
         "linha": "um guia de autoconhecimento",
-        "texto": "Um retrato do céu no momento do seu nascimento. Você compreende talentos, desafios e motivações, e decide com mais clareza.",
+        "texto": "Um retrato do céu no momento do seu nascimento, um verdadeiro guia da sua alma. Durante a consulta, você compreende seus talentos, desafios, motivações e até as lições que a vida te convida a aprender.",
+        "itens": ["Autoconhecimento profundo: entenda quem você é além dos rótulos.", "Clareza para tomar decisões alinhadas com sua essência.", "Reconexão com seu propósito e missão de vida.", "Melhoria nos relacionamentos: compreenda suas formas de amar e se relacionar.", "Direcionamento em momentos de dúvida ou transição."],
         "preco": "R$ 460"
       },
       {
@@ -106,8 +107,8 @@ export const textos: Record<Lingua, Textos> = {
       {
         "id": "mensal",
         "nome": "Mini leitura mensal",
-        "linha": "a Lua no seu mapa, a cada mês",
-        "texto": "Um áudio personalizado, de 10 a 12 minutos, com a influência da Lua no seu mapa astral, mostrando os temas que estarão em destaque no mês. O valor é do ciclo completo, as duas Luas. Os áudios são enviados por WhatsApp ou e-mail, e você pode reservar a sua leitura a cada início de mês.",
+        "linha": "o seu mês a partir do seu mapa",
+        "texto": "Um áudio personalizado, de 8 a 12 minutos, de acordo com o seu mapa, destacando os trânsitos principais, oportunidades, desafios e pontos de atenção.",
         "preco": "R$ 77",
         "pedido": "Olá, Fê! Vim pelo seu site e quero a Mini Leitura Mensal. Minha data, hora e cidade de nascimento:"
       }
@@ -119,11 +120,11 @@ export const textos: Record<Lingua, Textos> = {
         {
           "id": "intencoes",
           "nome": "Mapa das Intenções · R$ 147",
-          "linha": "um mapa com as suas metas para o ano, a partir de uma técnica de energia, e uma sessão de ThetaHealing para liberar os bloqueios"
+          "linha": "um mapa com as suas metas para o ano, a partir de uma técnica de energia, e uma sessão de ThetaHealing® para liberar o que te impede de manifestar suas metas"
         },
         {
           "nome": "Mini Leitura Anual · R$ 147",
-          "linha": "um áudio sobre o novo ciclo e um áudio de 8 a 12 minutos sobre o seu mapa",
+          "linha": "um áudio geral sobre a energia do ano de 2027 e um áudio personalizado de 8 a 12 minutos com os principais temas e tendências do seu ano, de acordo com o seu mapa astral",
           "pedido": "Olá, Fê! Vim pelo seu site e quero a Mini Leitura Anual. Minha data, hora e cidade de nascimento:"
         },
         {
@@ -180,6 +181,14 @@ export const textos: Record<Lingua, Textos> = {
     ],
     "depoimentos": {
       "astrologia": [
+        {
+          "texto": "Eu ainda fico chocada com a sua precisão!",
+          "autora": "cliente da mini leitura"
+        },
+        {
+          "texto": "Desde a primeira vez que fiz meu mapa, fiquei encantada com a quantidade de informações sobre mim e sobre o que esperar do ano que estava por vir.",
+          "autora": "cliente do mapa astral"
+        },
         {
           "texto": "As previsões foram bem de acordo com o que estou vivendo no momento. Estava um pouco perdida e essas informações me ajudam a mudar a forma de estar no mundo e levar 2027.",
           "autora": "cliente da mini leitura do ano"
@@ -245,7 +254,7 @@ export const textos: Record<Lingua, Textos> = {
     "comoTitulo": "how it works",
     "passos": [
       "Choose the session and the time that fit your routine.",
-      "Send your payment within 24 hours of booking. Without payment in that time, the slot is released.",
+      "After booking, you receive the payment details and guidance on WhatsApp. Payment must be sent within 24 hours, otherwise the slot is released.",
       "You receive a confirmation by e-mail with what you need to know.",
       "On the day, we meet online: Zoom, Google Meet or WhatsApp, whichever you prefer."
     ],
@@ -254,8 +263,9 @@ export const textos: Record<Lingua, Textos> = {
         "id": "mapa",
         "nome": "Birth chart",
         "linha": "a guide to self-knowledge",
-        "texto": "A picture of the sky at the moment you were born. You understand your gifts, challenges and motivations, and decide with more clarity.",
-        "preco": "R$ 460"
+        "texto": "A picture of the sky at the moment you were born, a true guide for your soul. In the session you understand your gifts, challenges, motivations and even the lessons life invites you to learn.",
+        "itens": ["Deep self-knowledge: understand who you are beyond labels.", "Clarity to make decisions aligned with your essence.", "Reconnection with your purpose and life mission.", "Better relationships: understand how you love and relate.", "Guidance in times of doubt or transition."],
+        "preco": "R$ 460 · US$ 159 via PayPal"
       },
       {
         "id": "transitos",
@@ -273,10 +283,10 @@ export const textos: Record<Lingua, Textos> = {
       },
       {
         "id": "mensal",
-        "nome": "Monthly mini reading",
-        "linha": "the Moon in your chart, every month",
-        "texto": "A personal audio, 10 to 12 minutes, on how the Moon touches your birth chart, showing the themes that will stand out in the month. The price covers the full cycle, both Moons. Audios are sent by WhatsApp or e-mail, and you can book your reading at the start of each month.",
-        "preco": "R$ 77",
+        "nome": "Moon Mastery · monthly mini reading",
+        "linha": "your month, read from your chart",
+        "texto": "A personal audio, 8 to 12 minutes, based on your chart, highlighting the main transits, opportunities, challenges and points of attention.",
+        "preco": "R$ 77 · US$ 33 a month or US$ 82 for 3 months, via PayPal",
         "pedido": "Hi Fê! I found you through your website and I would like the Monthly Mini Reading. My date, time and city of birth:"
       }
     ],
@@ -287,11 +297,11 @@ export const textos: Record<Lingua, Textos> = {
         {
           "id": "intencoes",
           "nome": "Map of Intentions · R$ 147",
-          "linha": "a map of your goals for the year, based on an energy technique, and a ThetaHealing session to release blocks"
+          "linha": "a map of your goals for the year, based on an energy technique, and a ThetaHealing® session to release what keeps you from manifesting them"
         },
         {
           "nome": "Annual Mini Reading · R$ 147",
-          "linha": "an audio about the new cycle and an 8 to 12 minute audio about your chart",
+          "linha": "a general audio about the energy of 2027 and a personal 8 to 12 minute audio with the main themes and trends of your year, based on your birth chart",
           "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading. My date, time and city of birth:"
         },
         {
@@ -327,7 +337,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "ThetaHealing® session",
         "linha": "rearranging what no longer fits you",
         "texto": "A one-to-one session, online.",
-        "preco": "R$ 297"
+        "preco": "R$ 297 · US$ 120 via PayPal"
       }
     },
     "constelacao": {
@@ -337,7 +347,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Family constellation session",
         "linha": "seeing your story through the eyes of the system",
         "texto": "Online, one-to-one or in a group.",
-        "preco": "R$ 297"
+        "preco": "R$ 297 · US$ 120 via PayPal"
       }
     },
     "sobre": [
@@ -348,6 +358,10 @@ export const textos: Record<Lingua, Textos> = {
     ],
     "depoimentos": {
       "astrologia": [
+        {
+          "texto": "I received so much confirmation and validation surrounding who I am, my purpose, and my path. I cannot recommend her enough.",
+          "autora": "natal chart and annual reading client"
+        },
         {
           "texto": "The forecasts matched what I am living right now. I was a bit lost, and this information is helping me change the way I show up in the world and go into 2027.",
           "autora": "annual mini reading client"
@@ -413,7 +427,7 @@ export const textos: Record<Lingua, Textos> = {
     "comoTitulo": "cómo funciona",
     "passos": [
       "Eliges la sesión y el horario que encaje en tu rutina.",
-      "Envía el pago en un plazo de 24 horas después de reservar. Sin el pago en ese plazo, el horario queda libre.",
+      "Después de reservar, recibes por WhatsApp los datos de pago y las indicaciones. El pago debe enviarse en un plazo de 24 horas; sin él, el horario queda libre.",
       "Recibes la confirmación por correo, con lo que necesitas saber.",
       "El día de la sesión nos vemos en línea: Zoom, Google Meet o WhatsApp, como prefieras."
     ],
@@ -422,8 +436,9 @@ export const textos: Record<Lingua, Textos> = {
         "id": "mapa",
         "nome": "Carta astral",
         "linha": "una guía de autoconocimiento",
-        "texto": "Un retrato del cielo en el momento de tu nacimiento. Comprendes tus talentos, desafíos y motivaciones, y decides con más claridad.",
-        "preco": "R$ 460"
+        "texto": "Un retrato del cielo en el momento de tu nacimiento, una verdadera guía de tu alma. En la consulta comprendes tus talentos, desafíos, motivaciones e incluso las lecciones que la vida te invita a aprender.",
+        "itens": ["Autoconocimiento profundo: entiende quién eres más allá de las etiquetas.", "Claridad para tomar decisiones alineadas con tu esencia.", "Reconexión con tu propósito y misión de vida.", "Mejores relaciones: comprende tu forma de amar y relacionarte.", "Orientación en momentos de duda o transición."],
+        "preco": "R$ 460 · US$ 159 por PayPal"
       },
       {
         "id": "transitos",
@@ -442,9 +457,9 @@ export const textos: Record<Lingua, Textos> = {
       {
         "id": "mensal",
         "nome": "Mini lectura mensual",
-        "linha": "la Luna en tu carta, cada mes",
-        "texto": "Un audio personalizado, de 10 a 12 minutos, con la influencia de la Luna en tu carta astral, que muestra los temas que se destacarán en el mes. El valor es del ciclo completo, las dos Lunas. Los audios se envían por WhatsApp o correo, y puedes reservar tu lectura a comienzos de cada mes.",
-        "preco": "R$ 77",
+        "linha": "tu mes a partir de tu carta",
+        "texto": "Un audio personalizado, de 8 a 12 minutos, de acuerdo con tu carta, que destaca los tránsitos principales, oportunidades, desafíos y puntos de atención.",
+        "preco": "R$ 77 · US$ 33 al mes o US$ 82 por 3 meses, por PayPal",
         "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Mensual. Mi fecha, hora y ciudad de nacimiento:"
       }
     ],
@@ -455,11 +470,11 @@ export const textos: Record<Lingua, Textos> = {
         {
           "id": "intencoes",
           "nome": "Mapa de las Intenciones · R$ 147",
-          "linha": "un mapa con tus metas para el año, a partir de una técnica de energía, y una sesión de ThetaHealing para liberar los bloqueos"
+          "linha": "un mapa con tus metas para el año, a partir de una técnica de energía, y una sesión de ThetaHealing® para liberar lo que te impide manifestarlas"
         },
         {
           "nome": "Mini Lectura Anual · R$ 147",
-          "linha": "un audio sobre el nuevo ciclo y un audio de 8 a 12 minutos sobre tu carta",
+          "linha": "un audio general sobre la energía de 2027 y un audio personalizado de 8 a 12 minutos con los principales temas y tendencias de tu año, según tu carta astral",
           "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Anual. Mi fecha, hora y ciudad de nacimiento:"
         },
         {
@@ -495,7 +510,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Sesión de ThetaHealing®",
         "linha": "reorganizar lo que ya no cabe en ti",
         "texto": "Una sesión individual, en línea.",
-        "preco": "R$ 297"
+        "preco": "R$ 297 · US$ 120 por PayPal"
       }
     },
     "constelacao": {
@@ -505,7 +520,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Sesión de constelaciones familiares",
         "linha": "mirar tu historia con los ojos del sistema",
         "texto": "En línea, individual o en grupo.",
-        "preco": "R$ 297"
+        "preco": "R$ 297 · US$ 120 por PayPal"
       }
     },
     "sobre": [
@@ -516,6 +531,10 @@ export const textos: Record<Lingua, Textos> = {
     ],
     "depoimentos": {
       "astrologia": [
+        {
+          "texto": "Todavía me sorprende tu precisión.",
+          "autora": "cliente de la mini lectura"
+        },
         {
           "texto": "Las previsiones coincidieron con lo que estoy viviendo ahora. Estaba un poco perdida y esta información me ayuda a cambiar mi forma de estar en el mundo y encarar 2027.",
           "autora": "cliente de la mini lectura del año"

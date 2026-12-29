@@ -137,6 +137,9 @@
       .bloco h2 { font-size: 2rem; }
       .coluna.secao { padding-left: 1.5rem; padding-right: 1.5rem; }
       .lista { padding-left: 1.2rem; margin: 0 0 2.5rem; } .lista li { margin-bottom: 0.9rem; }
+      .beneficios { list-style: none; padding: 0; margin: 0 0 1.2rem; font-size: 0.95rem; }
+      .beneficios li { margin-bottom: 0.5rem; }
+      .beneficios li::before { content: "✦ "; color: var(--dourado); }
       .preco { font-size: 1.7rem; color: var(--dourado); margin: 0 0 0.4rem; }
 
       .mapa { position: relative; width: min(230px, 62vw); aspect-ratio: 1; margin: 0 auto 1.2rem; }

@@ -89,6 +89,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
               <h3 class="serif">{a.nome}</h3>
               <p class="linha serif italico">{a.linha}</p>
               <p>{a.texto}</p>
+              {a.itens && <ul class="beneficios">{a.itens.map((x) => <li>{x}</li>)}</ul>}
               {a.preco && <p class="preco serif">{a.preco}</p>}
               {a.pedido && site.whatsapp
                 ? <a class="botao-linha" href={zap(a.pedido)}>{t.pedir}</a>
