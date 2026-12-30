@@ -17,6 +17,17 @@ export const agendas = {
   constelacao: 'https://cal.com/fernandaminh/constelacao',
 };
 
+// Mesmas agendas em inglês (usadas também no espanhol: o atendimento é em português ou inglês)
+export const agendasEn: typeof agendas = {
+  intencoes: 'https://cal.com/fernandaminh/map-of-intentions',
+  mapa: 'https://cal.com/fernandaminh/birth-chart',
+  transitos: 'https://cal.com/fernandaminh/transits-solar-return',
+  infantil: 'https://cal.com/fernandaminh/childs-chart',
+  mensal: '',
+  theta: 'https://cal.com/fernandaminh/thetahealing-session',
+  constelacao: 'https://cal.com/fernandaminh/family-constellation',
+};
+
 // Destaque da época (hoje: janeiro e fevereiro). false esconde.
 export const mostrarDestaque = true;
 

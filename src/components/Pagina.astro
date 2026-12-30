@@ -5,12 +5,13 @@ import '@fontsource/cormorant-garamond/500-italic.css';
 import '@fontsource-variable/nunito-sans';
 import '../estilo.css';
 import Bandeira from './Bandeira.astro';
-import { site, agendas, mostrarDestaque, rotas, textos, type Lingua, type Pagina } from '../conteudo';
+import { site, agendas, agendasEn, mostrarDestaque, rotas, textos, type Lingua, type Pagina } from '../conteudo';
 
 interface Props { lingua: Lingua; pagina: Pagina; }
 const { lingua, pagina } = Astro.props;
 const t = textos[lingua];
 const r = rotas[lingua];
+const agenda = lingua === 'pt' ? agendas : agendasEn;
 const linguas: [Lingua, string][] = [['pt', 'Português'], ['en', 'English'], ['es', 'Español']];
 const caminhos = ['astrologia', 'theta', 'constelacao'] as const;
 const zap = (msg: string) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}`;
@@ -93,7 +94,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
               {a.preco && <p class="preco serif">{a.preco}</p>}
               {a.pedido && site.whatsapp
                 ? <a class="botao-linha" href={zap(a.pedido)}>{t.pedir}</a>
-                : <a class="botao-linha" href={agendas[a.id] || '#como'}>{t.agendar}</a>}
+                : <a class="botao-linha" href={agenda[a.id] || '#como'}>{t.agendar}</a>}
             </article>
           ))}
         </div>
@@ -104,7 +105,7 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
           <h2 class="serif">{t.destaque.titulo}</h2>
           <p class="chamada serif italico">{t.destaque.linha}</p>
           {t.destaque.itens.map((i) => (
-            <article class="cartao"><h3 class="serif">{i.nome}</h3><p class="linha serif italico">{i.linha}</p>{i.id && <a class="botao-linha" href={agendas[i.id]}>{t.agendar}</a>}{i.pedido && site.whatsapp && <a class="botao-linha" href={zap(i.pedido)}>{t.pedir}</a>}</article>
+            <article class="cartao"><h3 class="serif">{i.nome}</h3><p class="linha serif italico">{i.linha}</p>{i.id && <a class="botao-linha" href={agenda[i.id]}>{t.agendar}</a>}{i.pedido && site.whatsapp && <a class="botao-linha" href={zap(i.pedido)}>{t.pedir}</a>}</article>
           ))}
         </section>
       )}
