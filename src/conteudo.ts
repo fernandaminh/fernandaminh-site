@@ -42,6 +42,7 @@ interface Textos {
   theta: { blocos: { titulo: string; texto: string }[]; outras: string; item: Atendimento };
   constelacao: { texto: string; item: Atendimento };
   sobre: string[];
+  faqTitulo: string; faq: { pergunta: string; resposta: string }[];
   // Publicar só com a autorização de quem escreveu (cliente sem nome).
   depoimentos: Record<'astrologia' | 'theta' | 'constelacao', Depoimento[]>;
 }
@@ -87,7 +88,13 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Mapa astral",
         "linha": "um guia de autoconhecimento",
         "texto": "Um retrato do céu no momento do seu nascimento, um verdadeiro guia da sua alma. Durante a consulta, você compreende seus talentos, desafios, motivações e até as lições que a vida te convida a aprender.",
-        "itens": ["Autoconhecimento profundo: entenda quem você é além dos rótulos.", "Clareza para tomar decisões alinhadas com sua essência.", "Reconexão com seu propósito e missão de vida.", "Melhoria nos relacionamentos: compreenda suas formas de amar e se relacionar.", "Direcionamento em momentos de dúvida ou transição."],
+        "itens": [
+          "Autoconhecimento profundo: entenda quem você é além dos rótulos.",
+          "Clareza para tomar decisões alinhadas com sua essência.",
+          "Reconexão com seu propósito e missão de vida.",
+          "Melhoria nos relacionamentos: compreenda suas formas de amar e se relacionar.",
+          "Direcionamento em momentos de dúvida ou transição."
+        ],
         "preco": "R$ 460"
       },
       {
@@ -182,12 +189,16 @@ export const textos: Record<Lingua, Textos> = {
     "depoimentos": {
       "astrologia": [
         {
-          "texto": "Eu ainda fico chocada com a sua precisão!",
+          "texto": "Eu ainda fico chocada com a sua precisão! Na leitura você falou: \"Dia 29/11, você vai encontrar pessoas do seu passado que podem te trazer novas oportunidades\". Daí, alguns dias depois, fui convidada por ex-colegas para o almoço de final de ano no dia 29! E agora em janeiro fui chamada para trabalhar com eles novamente!",
           "autora": "cliente da mini leitura"
         },
         {
           "texto": "Desde a primeira vez que fiz meu mapa, fiquei encantada com a quantidade de informações sobre mim e sobre o que esperar do ano que estava por vir.",
           "autora": "cliente do mapa astral"
+        },
+        {
+          "texto": "Quando percebi o tamanho da importância da astrologia, fiquei ainda mais encantada ao ver que o mapa dos meus 2 filhos trazia ainda mais detalhes sobre eles, o que me deu clareza para que nossa convivência melhore a cada dia!",
+          "autora": "sobre o mapa infantil"
         },
         {
           "texto": "As previsões foram bem de acordo com o que estou vivendo no momento. Estava um pouco perdida e essas informações me ajudam a mudar a forma de estar no mundo e levar 2027.",
@@ -204,11 +215,11 @@ export const textos: Record<Lingua, Textos> = {
           "autora": "cliente de ThetaHealing"
         },
         {
-          "texto": "Ela captou todas as nuances a serem trabalhadas em pouquíssimo tempo de conversa e trouxe a limpeza necessária para romper com padrões que não me serviam mais.",
+          "texto": "Quem tiver a oportunidade de fazer a sessão de ThetaHealing® com a Fernanda, faça! Ela captou todas as nuances a serem trabalhadas em pouquíssimo tempo de conversa e trouxe a limpeza e os downloads necessários para romper com todos os padrões que não me serviam mais no processo evolutivo. Gratidão por toda a leveza do processo e do resultado do atendimento.",
           "autora": "cliente de ThetaHealing"
         },
         {
-          "texto": "Como posso agradecer esse momento, foi incrível a sessão. A energia que fluiu foi fantástica, sensação de leveza e de muita limpeza.",
+          "texto": "Como posso agradecer esse momento, foi incrível a sessão de ThetaHealing® com a Fernanda. Super recomendo, pois a energia que fluiu foi fantástica, sensação de leveza e de que foi feita muita limpeza em todos os campos. Muito obrigada por essa ferramenta incrível que você conduziu perfeitamente.",
           "autora": "cliente de ThetaHealing"
         }
       ],
@@ -218,11 +229,62 @@ export const textos: Record<Lingua, Textos> = {
           "autora": "cliente de constelação"
         },
         {
-          "texto": "A constelação abriu caminhos internos e trouxe visibilidade para crenças e padrões que eu carregava há anos sem perceber. Foi como acender uma luz.",
+          "texto": "Conheci a constelação familiar através da Fernanda, em um momento em que eu me sentia travada diante de tantas perguntas profundas sobre mim mesma. A constelação abriu caminhos internos e trouxe visibilidade para crenças e padrões que eu carregava há anos sem perceber. Foi como acender uma luz. Essa vivência me trouxe clareza, força e coragem para agir, tomar decisões e seguir com mais leveza e consciência.",
           "autora": "cliente de constelação"
         }
       ]
-    }
+    },
+    "faqTitulo": "Dúvidas",
+    "faq": [
+      {
+        "pergunta": "Para quem são as sessões?",
+        "resposta": "Para todos aqueles que buscam autoconhecimento."
+      },
+      {
+        "pergunta": "Como marco?",
+        "resposta": "Escolha o atendimento e o horário no site. As mini leituras você pede pelo botão \"eu quero\"."
+      },
+      {
+        "pergunta": "Como pago?",
+        "resposta": "Depois de marcar, você recebe a chave Pix pelo WhatsApp. O pagamento é em até 24 horas, senão o horário é liberado. Fora do Brasil, PayPal."
+      },
+      {
+        "pergunta": "Quanto tempo dura?",
+        "resposta": "Cerca de 1 hora."
+      },
+      {
+        "pergunta": "É online?",
+        "resposta": "Sim, por Zoom, Google Meet ou WhatsApp, como você preferir."
+      },
+      {
+        "pergunta": "Em que idiomas você atende?",
+        "resposta": "Português e inglês."
+      },
+      {
+        "pergunta": "O que preciso informar para o mapa?",
+        "resposta": "Data, hora e local de nascimento (no mapa infantil, os da criança)."
+      },
+      {
+        "pergunta": "A mini leitura precisa de horário?",
+        "resposta": "Não, você recebe um áudio. O Mapa das Intenções precisa."
+      },
+      {
+        "pergunta": "Com quanta antecedência marco?",
+        "resposta": "Mapas, pelo menos 2 semanas. ThetaHealing e constelação, pelo menos 2 dias."
+      },
+      {
+        "pergunta": "E se eu precisar remarcar?",
+        "resposta": "Você pode remarcar até 3 vezes, sempre avisando pelo WhatsApp com pelo menos 48 horas de antecedência. Com menos de 48 horas, a sessão não pode mais ser remarcada."
+      },
+      {
+        "pergunta": "ThetaHealing tem a ver com religião?",
+        "resposta": "Não, basta estar aberto a se despedir do que já não serve."
+      },
+      {
+        "pergunta": "A constelação pode ser em grupo?",
+        "resposta": "Pode ser individual ou em grupo."
+      }
+    ]
   },
   "en": {
     "html": "en",
@@ -264,7 +326,13 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Birth chart",
         "linha": "a guide to self-knowledge",
         "texto": "A picture of the sky at the moment you were born, a true guide for your soul. In the session you understand your gifts, challenges, motivations and even the lessons life invites you to learn.",
-        "itens": ["Deep self-knowledge: understand who you are beyond labels.", "Clarity to make decisions aligned with your essence.", "Reconnection with your purpose and life mission.", "Better relationships: understand how you love and relate.", "Guidance in times of doubt or transition."],
+        "itens": [
+          "Deep self-knowledge: understand who you are beyond labels.",
+          "Clarity to make decisions aligned with your essence.",
+          "Reconnection with your purpose and life mission.",
+          "Better relationships: understand how you love and relate.",
+          "Guidance in times of doubt or transition."
+        ],
         "preco": "R$ 460 · US$ 159 via PayPal"
       },
       {
@@ -359,8 +427,16 @@ export const textos: Record<Lingua, Textos> = {
     "depoimentos": {
       "astrologia": [
         {
+          "texto": "I am still amazed at how precise you are! In the reading you said: \"On November 29 you will meet people from your past who may bring you new opportunities\". A few days later, former colleagues invited me to the end-of-year lunch on the 29th! And now, in January, I have been invited to work with them again!",
+          "autora": "mini reading client"
+        },
+        {
           "texto": "I received so much confirmation and validation surrounding who I am, my purpose, and my path. I cannot recommend her enough.",
           "autora": "natal chart and annual reading client"
+        },
+        {
+          "texto": "When I realised how much astrology matters, I was even more delighted to see that my two children’s charts brought even more detail about them, which gave me the clarity for our life together to get better every day!",
+          "autora": "on the child’s chart"
         },
         {
           "texto": "The forecasts matched what I am living right now. I was a bit lost, and this information is helping me change the way I show up in the world and go into 2027.",
@@ -377,11 +453,11 @@ export const textos: Record<Lingua, Textos> = {
           "autora": "ThetaHealing client"
         },
         {
-          "texto": "She picked up everything that needed work after a very short conversation and brought the clearing I needed to break patterns that no longer served me.",
+          "texto": "If you have the chance to do a ThetaHealing® session with Fernanda, do it! She picked up everything that needed work after a very short conversation and brought the clearing and the downloads I needed to break all the patterns that no longer served me on my path. Grateful for how light the process and its result were.",
           "autora": "ThetaHealing client"
         },
         {
-          "texto": "How can I thank you for this moment, the session was amazing. The energy that flowed was fantastic, a feeling of lightness and deep cleansing.",
+          "texto": "How can I thank you for this moment, the ThetaHealing® session with Fernanda was amazing. I highly recommend it: the energy that flowed was fantastic, a feeling of lightness and of deep cleansing on every level. Thank you so much for this incredible tool, which you guided perfectly.",
           "autora": "ThetaHealing client"
         }
       ],
@@ -391,11 +467,62 @@ export const textos: Record<Lingua, Textos> = {
           "autora": "constellation client"
         },
         {
-          "texto": "The constellation opened inner paths and made visible beliefs and patterns I had carried for years without noticing. It was like switching on a light.",
+          "texto": "I came to family constellation through Fernanda, at a time when I felt stuck in front of so many deep questions about myself. The constellation opened inner paths and made visible beliefs and patterns I had carried for years without noticing. It was like switching on a light. The experience gave me clarity, strength and courage to act, make decisions and move on with more lightness and awareness.",
           "autora": "constellation client"
         }
       ]
-    }
+    },
+    "faqTitulo": "Questions",
+    "faq": [
+      {
+        "pergunta": "Who are the sessions for?",
+        "resposta": "For everyone looking for self-knowledge."
+      },
+      {
+        "pergunta": "How do I book?",
+        "resposta": "Choose the session and the time on the site. Mini readings are ordered with the \"I want it\" button."
+      },
+      {
+        "pergunta": "How do I pay?",
+        "resposta": "After booking, you receive the payment details on WhatsApp. Payment is due within 24 hours, otherwise the slot is released. Outside Brazil, via PayPal."
+      },
+      {
+        "pergunta": "How long does it take?",
+        "resposta": "About 1 hour."
+      },
+      {
+        "pergunta": "Is it online?",
+        "resposta": "Yes, by Zoom, Google Meet or WhatsApp, whichever you prefer."
+      },
+      {
+        "pergunta": "Which languages do you work in?",
+        "resposta": "Portuguese and English."
+      },
+      {
+        "pergunta": "What do I need to send for a chart?",
+        "resposta": "Date, time and place of birth (for the child’s chart, the child’s)."
+      },
+      {
+        "pergunta": "Does the mini reading need an appointment?",
+        "resposta": "No, you receive an audio. The Map of Intentions does."
+      },
+      {
+        "pergunta": "How far in advance should I book?",
+        "resposta": "Charts, at least 2 weeks. ThetaHealing and constellation, at least 2 days."
+      },
+      {
+        "pergunta": "What if I need to reschedule?",
+        "resposta": "You can reschedule up to 3 times, always letting me know on WhatsApp at least 48 hours ahead. With less than 48 hours’ notice, the session can no longer be moved."
+      },
+      {
+        "pergunta": "Is ThetaHealing related to religion?",
+        "resposta": "No, you only need to be open to letting go of what no longer serves you."
+      },
+      {
+        "pergunta": "Can the constellation be done in a group?",
+        "resposta": "It can be one-to-one or in a group."
+      }
+    ]
   },
   "es": {
     "html": "es",
@@ -437,7 +564,13 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Carta astral",
         "linha": "una guía de autoconocimiento",
         "texto": "Un retrato del cielo en el momento de tu nacimiento, una verdadera guía de tu alma. En la consulta comprendes tus talentos, desafíos, motivaciones e incluso las lecciones que la vida te invita a aprender.",
-        "itens": ["Autoconocimiento profundo: entiende quién eres más allá de las etiquetas.", "Claridad para tomar decisiones alineadas con tu esencia.", "Reconexión con tu propósito y misión de vida.", "Mejores relaciones: comprende tu forma de amar y relacionarte.", "Orientación en momentos de duda o transición."],
+        "itens": [
+          "Autoconocimiento profundo: entiende quién eres más allá de las etiquetas.",
+          "Claridad para tomar decisiones alineadas con tu esencia.",
+          "Reconexión con tu propósito y misión de vida.",
+          "Mejores relaciones: comprende tu forma de amar y relacionarte.",
+          "Orientación en momentos de duda o transición."
+        ],
         "preco": "R$ 460 · US$ 159 por PayPal"
       },
       {
@@ -532,12 +665,16 @@ export const textos: Record<Lingua, Textos> = {
     "depoimentos": {
       "astrologia": [
         {
-          "texto": "Todavía me sorprende tu precisión.",
+          "texto": "¡Todavía me sorprende tu precisión! En la lectura dijiste: \"El 29/11 vas a encontrar personas de tu pasado que pueden traerte nuevas oportunidades\". Unos días después, antiguos colegas me invitaron al almuerzo de fin de año el día 29. ¡Y ahora, en enero, me llamaron para trabajar con ellos otra vez!",
           "autora": "cliente de la mini lectura"
         },
         {
           "texto": "Las previsiones coincidieron con lo que estoy viviendo ahora. Estaba un poco perdida y esta información me ayuda a cambiar mi forma de estar en el mundo y encarar 2027.",
           "autora": "cliente de la mini lectura del año"
+        },
+        {
+          "texto": "Cuando me di cuenta de la importancia de la astrología, me encantó todavía más ver que las cartas de mis 2 hijos traían aún más detalles sobre ellos, lo que me dio claridad para que nuestra convivencia mejore cada día.",
+          "autora": "sobre la carta infantil"
         },
         {
           "texto": "Qué gratificante es llegar a diciembre y ver que lo logré. Gracias por ser esta luz en mi vida.",
@@ -550,11 +687,11 @@ export const textos: Record<Lingua, Textos> = {
           "autora": "cliente de ThetaHealing"
         },
         {
-          "texto": "Captó todos los matices que había que trabajar en muy poco tiempo de conversación y trajo la limpieza necesaria para romper patrones que ya no me servían.",
+          "texto": "Si tienes la oportunidad de hacer una sesión de ThetaHealing® con Fernanda, ¡hazla! Captó todos los matices que había que trabajar en muy poco tiempo de conversación y trajo la limpieza y los downloads necesarios para romper con todos los patrones que ya no me servían en mi camino. Gratitud por la ligereza del proceso y del resultado.",
           "autora": "cliente de ThetaHealing"
         },
         {
-          "texto": "Cómo agradecer este momento, la sesión fue increíble. La energía que fluyó fue fantástica, una sensación de ligereza y de mucha limpieza.",
+          "texto": "¿Cómo agradecer este momento? La sesión de ThetaHealing® con Fernanda fue increíble. La recomiendo muchísimo: la energía que fluyó fue fantástica, sensación de ligereza y de mucha limpieza en todos los campos. Muchas gracias por esta herramienta increíble que condujiste perfectamente.",
           "autora": "cliente de ThetaHealing"
         }
       ],
@@ -564,11 +701,62 @@ export const textos: Record<Lingua, Textos> = {
           "autora": "cliente de constelaciones"
         },
         {
-          "texto": "La constelación abrió caminos internos y dio visibilidad a creencias y patrones que cargaba desde hacía años sin darme cuenta. Fue como encender una luz.",
+          "texto": "Conocí las constelaciones familiares a través de Fernanda, en un momento en que me sentía trabada ante tantas preguntas profundas sobre mí misma. La constelación abrió caminos internos y dio visibilidad a creencias y patrones que cargaba desde hacía años sin darme cuenta. Fue como encender una luz. La experiencia me dio claridad, fuerza y valor para actuar, tomar decisiones y seguir con más ligereza y conciencia.",
           "autora": "cliente de constelaciones"
         }
       ]
-    }
+    },
+    "faqTitulo": "Dudas",
+    "faq": [
+      {
+        "pergunta": "¿Para quién son las sesiones?",
+        "resposta": "Para todas las personas que buscan autoconocimiento."
+      },
+      {
+        "pergunta": "¿Cómo reservo?",
+        "resposta": "Elige la sesión y el horario en el sitio. Las mini lecturas se piden con el botón \"lo quiero\"."
+      },
+      {
+        "pergunta": "¿Cómo pago?",
+        "resposta": "Después de reservar, recibes por WhatsApp los datos de pago. El pago debe hacerse en un plazo de 24 horas; sin él, el horario queda libre. Fuera de Brasil, PayPal."
+      },
+      {
+        "pergunta": "¿Cuánto dura?",
+        "resposta": "Alrededor de 1 hora."
+      },
+      {
+        "pergunta": "¿Es en línea?",
+        "resposta": "Sí, por Zoom, Google Meet o WhatsApp, como prefieras."
+      },
+      {
+        "pergunta": "¿En qué idiomas atiendes?",
+        "resposta": "Las sesiones son en portugués o inglés."
+      },
+      {
+        "pergunta": "¿Qué necesito enviar para la carta?",
+        "resposta": "Fecha, hora y lugar de nacimiento (en la carta infantil, los del niño o la niña)."
+      },
+      {
+        "pergunta": "¿La mini lectura necesita horario?",
+        "resposta": "No, recibes un audio. El Mapa de las Intenciones sí."
+      },
+      {
+        "pergunta": "¿Con cuánta antelación reservo?",
+        "resposta": "Cartas, al menos 2 semanas. ThetaHealing y constelaciones, al menos 2 días."
+      },
+      {
+        "pergunta": "¿Y si necesito cambiar la fecha?",
+        "resposta": "Puedes cambiarla hasta 3 veces, siempre avisando por WhatsApp con al menos 48 horas de antelación. Con menos de 48 horas, ya no es posible cambiarla."
+      },
+      {
+        "pergunta": "¿ThetaHealing tiene que ver con religión?",
+        "resposta": "No, basta estar abierto a despedirse de lo que ya no sirve."
+      },
+      {
+        "pergunta": "¿La constelación puede ser en grupo?",
+        "resposta": "Puede ser individual o en grupo."
+      }
+    ]
   }
 };
 

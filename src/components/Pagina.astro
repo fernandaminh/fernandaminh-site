@@ -130,6 +130,13 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
         </>
       )}
 
+      <section class="secao" id="duvidas">
+        <div class="coluna faq">
+          <h2 class="serif">{t.faqTitulo}</h2>
+          {t.faq.map((f) => <details><summary class="serif">{f.pergunta}</summary><p>{f.resposta}</p></details>)}
+        </div>
+      </section>
+
       {pagina !== 'capa' && (
         <nav class="coluna caminhos" aria-label={t.outros}>
           {caminhos.filter((c) => c !== pagina).map((c) => (
