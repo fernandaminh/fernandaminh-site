@@ -49,7 +49,7 @@ interface Textos {
   agendar: string; voltar: string; outros: string; dizem: string; duvidas: string; whats: string; pedir: string; ola: string; faixa: string;
   comoTitulo: string; passos: string[];
   astrologia: Atendimento[];
-  destaque: { titulo: string; linha: string; itens: { nome: string; linha: string; id?: keyof typeof agendas; pedido?: string }[] };
+  destaque: { titulo: string; linha: string; itens: { nome: string; linha: string; id?: keyof typeof agendas; pedido?: string; mais?: string[]; itens?: string[]; fim?: string; preco?: string }[] };
   theta: { blocos: { titulo: string; texto: string }[]; outras: string; item: Atendimento };
   constelacao: { texto: string; item: Atendimento };
   sobre: string[];
@@ -151,9 +151,20 @@ export const textos: Record<Lingua, Textos> = {
           "pedido": "Olá, Fê! Vim pelo seu site e quero o combo Mini Leitura Anual + Mapa das Intenções. Minha data, hora e cidade de nascimento:"
         },
         {
-          "nome": "Marte retrógrado · R$ 47",
-          "linha": "de 10 de janeiro a 1º de abril: um áudio só seu, de 7 a 10 minutos, a partir do seu mapa, sobre a área da sua vida que Marte vai movimentar e como usar melhor essa força. R$ 47 até 31/01, depois R$ 67 até 28/02",
-          "pedido": "Olá, Fê! Vim pelo seu site e quero o áudio de Marte retrógrado. Minha data, hora e cidade de nascimento:"
+          "nome": "Marte retrógrado · R$ 47",
+          "linha": "Marte fica retrógrado de 10 de janeiro a 1º de abril. Vai mexer com todo mundo, mas não no mesmo lugar.",
+          "pedido": "Olá, Fê! Vim pelo seu site e quero o áudio de Marte retrógrado. Minha data, hora e cidade de nascimento:",
+          "mais": [
+            "Para uma pessoa, pega no trabalho. Para outra, no casamento, no dinheiro ou naquela raiva que ela engole faz tempo.",
+            "E no seu mapa, onde ele vai passar? Eu te conto em um áudio só seu, de 7 a 10 minutos, gravado a partir do seu mapa:"
+          ],
+          "itens": [
+            "qual área da sua vida Marte vai movimentar",
+            "onde você está gastando energia à toa",
+            "como usar melhor essa força até abril"
+          ],
+          "fim": "Não é previsão pronta. É a minha voz, falando do seu mapa, para você ouvir quantas vezes quiser.",
+          "preco": "R$ 47 até 31/01. Depois, R$ 67 até 28/02"
         }
       ]
     },
@@ -201,6 +212,10 @@ export const textos: Record<Lingua, Textos> = {
       "astrologia": [
         {
           "texto": "Eu ainda fico chocada com a sua precisão! Na leitura você falou: \"Dia 29/11, você vai encontrar pessoas do seu passado que podem te trazer novas oportunidades\". Daí, alguns dias depois, fui convidada por ex-colegas para o almoço de final de ano no dia 29! E agora em janeiro fui chamada para trabalhar com eles novamente!",
+          "autora": "cliente da mini leitura"
+        },
+        {
+          "texto": "Sua mini leitura é sempre certeira!!!!",
           "autora": "cliente da mini leitura"
         },
         {
@@ -389,9 +404,20 @@ export const textos: Record<Lingua, Textos> = {
           "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading + Map of Intentions combo. My date, time and city of birth:"
         },
         {
-          "nome": "Mars retrograde · R$ 47",
-          "linha": "January 10 to April 1: an audio just for you, 7 to 10 minutes, based on your chart, on the area of your life Mars will stir and how to use that force well. R$ 47 until January 31, then R$ 67 until February 28",
-          "pedido": "Hi Fê! I found you through your website and I would like the Mars retrograde audio. My date, time and city of birth:"
+          "nome": "Mars retrograde · R$ 47",
+          "linha": "Mars is retrograde from January 10 to April 1. It will stir everyone, but not in the same place.",
+          "pedido": "Hi Fê! I found you through your website and I would like the Mars retrograde audio. My date, time and city of birth:",
+          "mais": [
+            "For one person it hits work. For another, marriage, money or that anger they have been swallowing for a long time.",
+            "And in your chart, where will it pass? I will tell you in an audio just for you, 7 to 10 minutes, recorded from your chart:"
+          ],
+          "itens": [
+            "which area of your life Mars will move",
+            "where you are spending energy for nothing",
+            "how to use that force better until April"
+          ],
+          "fim": "It is not a ready-made forecast. It is my voice, talking about your chart, for you to listen as many times as you like.",
+          "preco": "R$ 47 until January 31. Then R$ 67 until February 28"
         }
       ]
     },
@@ -439,6 +465,10 @@ export const textos: Record<Lingua, Textos> = {
       "astrologia": [
         {
           "texto": "I am still amazed at how precise you are! In the reading you said: \"On November 29 you will meet people from your past who may bring you new opportunities\". A few days later, former colleagues invited me to the end-of-year lunch on the 29th! And now, in January, I have been invited to work with them again!",
+          "autora": "mini reading client"
+        },
+        {
+          "texto": "Your mini reading is always spot on!!!!",
           "autora": "mini reading client"
         },
         {
@@ -627,9 +657,20 @@ export const textos: Record<Lingua, Textos> = {
           "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el combo Mini Lectura Anual + Mapa de las Intenciones. Mi fecha, hora y ciudad de nacimiento:"
         },
         {
-          "nome": "Marte retrógrado · R$ 47",
-          "linha": "del 10 de enero al 1 de abril: un audio solo para ti, de 7 a 10 minutos, a partir de tu carta, sobre el área de tu vida que Marte va a mover y cómo usar mejor esa fuerza. R$ 47 hasta el 31/01, después R$ 67 hasta el 28/02",
-          "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el audio de Marte retrógrado. Mi fecha, hora y ciudad de nacimiento:"
+          "nome": "Marte retrógrado · R$ 47",
+          "linha": "Marte está retrógrado del 10 de enero al 1 de abril. Va a mover a todo el mundo, pero no en el mismo lugar.",
+          "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el audio de Marte retrógrado. Mi fecha, hora y ciudad de nacimiento:",
+          "mais": [
+            "A una persona le toca el trabajo. A otra, el matrimonio, el dinero o esa rabia que se traga desde hace tiempo.",
+            "Y en tu carta, ¿por dónde va a pasar? Te lo cuento en un audio solo para ti, de 7 a 10 minutos, grabado a partir de tu carta:"
+          ],
+          "itens": [
+            "qué área de tu vida va a mover Marte",
+            "dónde estás gastando energía en vano",
+            "cómo usar mejor esa fuerza hasta abril"
+          ],
+          "fim": "No es una predicción hecha. Es mi voz, hablando de tu carta, para que la escuches cuantas veces quieras.",
+          "preco": "R$ 47 hasta el 31/01. Después, R$ 67 hasta el 28/02"
         }
       ]
     },
@@ -677,6 +718,10 @@ export const textos: Record<Lingua, Textos> = {
       "astrologia": [
         {
           "texto": "¡Todavía me sorprende tu precisión! En la lectura dijiste: \"El 29/11 vas a encontrar personas de tu pasado que pueden traerte nuevas oportunidades\". Unos días después, antiguos colegas me invitaron al almuerzo de fin de año el día 29. ¡Y ahora, en enero, me llamaron para trabajar con ellos otra vez!",
+          "autora": "cliente de la mini lectura"
+        },
+        {
+          "texto": "¡Tu mini lectura siempre acierta!!!!",
           "autora": "cliente de la mini lectura"
         },
         {
