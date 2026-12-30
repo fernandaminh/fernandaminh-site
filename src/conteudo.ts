@@ -119,7 +119,7 @@ export const textos: Record<Lingua, Textos> = {
         "id": "infantil",
         "nome": "Mapa infantil",
         "linha": "a criança pelo céu do dia em que nasceu",
-        "texto": "Para mães e pais compreenderem a essência, os talentos e as necessidades de cada filho.",
+        "texto": "Para mães e pais compreenderem a essência, os talentos e as necessidades de cada filho. Primeiro eu preparo e te envio o mapa; a conversa vem depois.",
         "preco": "R$ 380"
       },
       {
@@ -359,28 +359,27 @@ export const textos: Record<Lingua, Textos> = {
           "Better relationships: understand how you love and relate.",
           "Guidance in times of doubt or transition."
         ],
-        "preco": "R$ 460 · US$ 159 via PayPal"
+        "preco": "US$ 159 via PayPal"
       },
       {
         "id": "transitos",
         "nome": "Transits and Solar Return",
         "linha": "the map of your year",
         "texto": "The energy of the moment and what this cycle is asking of you.",
-        "preco": "R$ 460"
+        "preco": "US$ 159 via PayPal"
       },
       {
         "id": "infantil",
         "nome": "Child’s chart",
         "linha": "your child through the sky of their birth day",
-        "texto": "For parents to understand each child’s essence, talents and needs.",
-        "preco": "R$ 380"
+        "texto": "For parents to understand each child’s essence, talents and needs. I prepare and send you the chart first; we talk about it afterwards."
       },
       {
         "id": "mensal",
-        "nome": "Moon Mastery · monthly mini reading",
+        "nome": "Monthly mini reading",
         "linha": "your month, read from your chart",
         "texto": "A personal audio, 8 to 12 minutes, based on your chart, highlighting the main transits, opportunities, challenges and points of attention.",
-        "preco": "R$ 77 · US$ 33 a month or US$ 82 for 3 months, via PayPal",
+        "preco": "US$ 33 a month or US$ 82 for 3 months, via PayPal",
         "pedido": "Hi Fê! I found you through your website and I would like the Monthly Mini Reading. My date, time and city of birth:"
       }
     ],
@@ -390,21 +389,21 @@ export const textos: Record<Lingua, Textos> = {
       "itens": [
         {
           "id": "intencoes",
-          "nome": "Map of Intentions · R$ 147",
+          "nome": "Map of Intentions · US$ 37",
           "linha": "a map of your goals for the year, based on an energy technique, and a ThetaHealing® session to release what keeps you from manifesting them"
         },
         {
-          "nome": "Annual Mini Reading · R$ 147",
+          "nome": "Annual Mini Reading · US$ 37",
           "linha": "a general audio about the energy of 2027 and a personal 8 to 12 minute audio with the main themes and trends of your year, based on your birth chart",
           "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading. My date, time and city of birth:"
         },
         {
-          "nome": "Both together · R$ 247",
-          "linha": "instead of R$ 294",
+          "nome": "Both together",
+          "linha": "Annual Mini Reading and Map of Intentions",
           "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading + Map of Intentions combo. My date, time and city of birth:"
         },
         {
-          "nome": "Mars retrograde · R$ 47",
+          "nome": "Mars retrograde · US$ 22",
           "linha": "Mars is retrograde from January 10 to April 1. It will stir everyone, but not in the same place.",
           "pedido": "Hi Fê! I found you through your website and I would like the Mars retrograde audio. My date, time and city of birth:",
           "mais": [
@@ -417,7 +416,7 @@ export const textos: Record<Lingua, Textos> = {
             "how to use that force better until April"
           ],
           "fim": "It is not a ready-made forecast. It is my voice, talking about your chart, for you to listen as many times as you like.",
-          "preco": "R$ 47 until January 31. Then R$ 67 until February 28"
+          "preco": "US$ 22 via PayPal"
         }
       ]
     },
@@ -442,7 +441,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "ThetaHealing® session",
         "linha": "rearranging what no longer fits you",
         "texto": "A one-to-one session, online.",
-        "preco": "R$ 297 · US$ 120 via PayPal"
+        "preco": "US$ 120 via PayPal"
       }
     },
     "constelacao": {
@@ -452,7 +451,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Family constellation session",
         "linha": "seeing your story through the eyes of the system",
         "texto": "Online, one-to-one or in a group.",
-        "preco": "R$ 297 · US$ 120 via PayPal"
+        "preco": "US$ 120 via PayPal"
       }
     },
     "sobre": [
@@ -612,28 +611,27 @@ export const textos: Record<Lingua, Textos> = {
           "Mejores relaciones: comprende tu forma de amar y relacionarte.",
           "Orientación en momentos de duda o transición."
         ],
-        "preco": "R$ 460 · US$ 159 por PayPal"
+        "preco": "US$ 159 por PayPal"
       },
       {
         "id": "transitos",
         "nome": "Tránsitos y Revolución Solar",
         "linha": "el mapa de tu año",
         "texto": "La energía del momento y lo que este ciclo te está pidiendo.",
-        "preco": "R$ 460"
+        "preco": "US$ 159 por PayPal"
       },
       {
         "id": "infantil",
         "nome": "Carta infantil",
         "linha": "tu hijo a través del cielo del día en que nació",
-        "texto": "Para que madres y padres comprendan la esencia, los talentos y las necesidades de cada hijo.",
-        "preco": "R$ 380"
+        "texto": "Para que madres y padres comprendan la esencia, los talentos y las necesidades de cada hijo. Primero preparo y te envío la carta; después conversamos sobre ella."
       },
       {
         "id": "mensal",
         "nome": "Mini lectura mensual",
         "linha": "tu mes a partir de tu carta",
         "texto": "Un audio personalizado, de 8 a 12 minutos, de acuerdo con tu carta, que destaca los tránsitos principales, oportunidades, desafíos y puntos de atención.",
-        "preco": "R$ 77 · US$ 33 al mes o US$ 82 por 3 meses, por PayPal",
+        "preco": "US$ 33 al mes o US$ 82 por 3 meses, por PayPal",
         "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Mensual. Mi fecha, hora y ciudad de nacimiento:"
       }
     ],
@@ -643,21 +641,21 @@ export const textos: Record<Lingua, Textos> = {
       "itens": [
         {
           "id": "intencoes",
-          "nome": "Mapa de las Intenciones · R$ 147",
+          "nome": "Mapa de las Intenciones · US$ 37",
           "linha": "un mapa con tus metas para el año, a partir de una técnica de energía, y una sesión de ThetaHealing® para liberar lo que te impide manifestarlas"
         },
         {
-          "nome": "Mini Lectura Anual · R$ 147",
+          "nome": "Mini Lectura Anual · US$ 37",
           "linha": "un audio general sobre la energía de 2027 y un audio personalizado de 8 a 12 minutos con los principales temas y tendencias de tu año, según tu carta astral",
           "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Anual. Mi fecha, hora y ciudad de nacimiento:"
         },
         {
-          "nome": "Los dos juntos · R$ 247",
-          "linha": "antes R$ 294",
+          "nome": "Los dos juntos",
+          "linha": "Mini Lectura Anual y Mapa de las Intenciones",
           "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el combo Mini Lectura Anual + Mapa de las Intenciones. Mi fecha, hora y ciudad de nacimiento:"
         },
         {
-          "nome": "Marte retrógrado · R$ 47",
+          "nome": "Marte retrógrado · US$ 22",
           "linha": "Marte está retrógrado del 10 de enero al 1 de abril. Va a mover a todo el mundo, pero no en el mismo lugar.",
           "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el audio de Marte retrógrado. Mi fecha, hora y ciudad de nacimiento:",
           "mais": [
@@ -670,7 +668,7 @@ export const textos: Record<Lingua, Textos> = {
             "cómo usar mejor esa fuerza hasta abril"
           ],
           "fim": "No es una predicción hecha. Es mi voz, hablando de tu carta, para que la escuches cuantas veces quieras.",
-          "preco": "R$ 47 hasta el 31/01. Después, R$ 67 hasta el 28/02"
+          "preco": "US$ 22 por PayPal"
         }
       ]
     },
@@ -695,7 +693,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Sesión de ThetaHealing®",
         "linha": "reorganizar lo que ya no cabe en ti",
         "texto": "Una sesión individual, en línea.",
-        "preco": "R$ 297 · US$ 120 por PayPal"
+        "preco": "US$ 120 por PayPal"
       }
     },
     "constelacao": {
@@ -705,7 +703,7 @@ export const textos: Record<Lingua, Textos> = {
         "nome": "Sesión de constelaciones familiares",
         "linha": "mirar tu historia con los ojos del sistema",
         "texto": "En línea, individual o en grupo.",
-        "preco": "R$ 297 · US$ 120 por PayPal"
+        "preco": "US$ 120 por PayPal"
       }
     },
     "sobre": [
