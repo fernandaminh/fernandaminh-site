@@ -372,7 +372,8 @@ export const textos: Record<Lingua, Textos> = {
         "id": "infantil",
         "nome": "Child’s chart",
         "linha": "your child through the sky of their birth day",
-        "texto": "For parents to understand each child’s essence, talents and needs. I prepare and send you the chart first; we talk about it afterwards."
+        "texto": "For parents to understand each child’s essence, talents and needs. I prepare and send you the chart first; we talk about it afterwards.",
+        "preco": "US$ 159 via PayPal"
       },
       {
         "id": "mensal",
@@ -398,7 +399,7 @@ export const textos: Record<Lingua, Textos> = {
           "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading. My date, time and city of birth:"
         },
         {
-          "nome": "Both together",
+          "nome": "Both together · US$ 67",
           "linha": "Annual Mini Reading and Map of Intentions",
           "pedido": "Hi Fê! I found you through your website and I would like the Annual Mini Reading + Map of Intentions combo. My date, time and city of birth:"
         },
@@ -624,7 +625,8 @@ export const textos: Record<Lingua, Textos> = {
         "id": "infantil",
         "nome": "Carta infantil",
         "linha": "tu hijo a través del cielo del día en que nació",
-        "texto": "Para que madres y padres comprendan la esencia, los talentos y las necesidades de cada hijo. Primero preparo y te envío la carta; después conversamos sobre ella."
+        "texto": "Para que madres y padres comprendan la esencia, los talentos y las necesidades de cada hijo. Primero preparo y te envío la carta; después conversamos sobre ella.",
+        "preco": "US$ 159 por PayPal"
       },
       {
         "id": "mensal",
@@ -650,7 +652,7 @@ export const textos: Record<Lingua, Textos> = {
           "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero la Mini Lectura Anual. Mi fecha, hora y ciudad de nacimiento:"
         },
         {
-          "nome": "Los dos juntos",
+          "nome": "Los dos juntos · US$ 67",
           "linha": "Mini Lectura Anual y Mapa de las Intenciones",
           "pedido": "¡Hola, Fê! Vengo de tu sitio y quiero el combo Mini Lectura Anual + Mapa de las Intenciones. Mi fecha, hora y ciudad de nacimiento:"
         },
