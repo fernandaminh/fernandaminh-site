@@ -100,6 +100,8 @@ const titulo = pagina === 'capa' ? t.titulo : `${t.nomes[pagina]} · Fernanda Fa
         </div>
       )}
 
+      {(pagina === 'theta' || pagina === 'constelacao') && <p class="coluna detalhe" style="text-align:center;padding-bottom:1.75rem">{t.avisoSaude}</p>}
+
       {pagina === 'astrologia' && mostrarDestaque && (
         <section class="coluna secao" id="promocoes">
           <h2 class="serif">{t.destaque.titulo}</h2>

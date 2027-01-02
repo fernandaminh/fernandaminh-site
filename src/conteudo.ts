@@ -53,7 +53,7 @@ interface Textos {
   theta: { blocos: { titulo: string; texto: string }[]; outras: string; item: Atendimento };
   constelacao: { texto: string; item: Atendimento };
   sobre: string[];
-  faqTitulo: string; faq: { pergunta: string; resposta: string }[];
+  avisoSaude: string; faqTitulo: string; faq: { pergunta: string; resposta: string }[];
   // Publicar só com a autorização de quem escreveu (cliente sem nome).
   depoimentos: Record<'astrologia' | 'theta' | 'constelacao', Depoimento[]>;
 }
@@ -260,6 +260,7 @@ export const textos: Record<Lingua, Textos> = {
         }
       ]
     },
+    "avisoSaude": "Este atendimento não substitui acompanhamento médico ou psicológico.",
     "faqTitulo": "Dúvidas",
     "faq": [
       {
@@ -513,6 +514,7 @@ export const textos: Record<Lingua, Textos> = {
         }
       ]
     },
+    "avisoSaude": "This session does not replace medical or psychological care.",
     "faqTitulo": "Questions",
     "faq": [
       {
@@ -762,6 +764,7 @@ export const textos: Record<Lingua, Textos> = {
         }
       ]
     },
+    "avisoSaude": "Esta sesión no sustituye el acompañamiento médico o psicológico.",
     "faqTitulo": "Dudas",
     "faq": [
       {
